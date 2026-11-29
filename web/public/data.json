@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:01:12.114013+00:00",
+  "generated_at": "2026-11-29T23:01:12.782707+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,22 +8,22 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 589,
-      "acc_1x2": 51.1036,
-      "acc_ou": 58.4041,
-      "acc_score": 10.5263,
-      "brier": 0.6005,
-      "logloss": 1.0178,
-      "rps": 0.211
+      "n": 590,
+      "acc_1x2": 51.0169,
+      "acc_ou": 58.4746,
+      "acc_score": 10.5085,
+      "brier": 0.6011,
+      "logloss": 1.0186,
+      "rps": 0.2115
     },
     "elo-v1": {
-      "n": 590,
-      "acc_1x2": 52.2034,
-      "acc_ou": 53.0508,
-      "acc_score": 8.9831,
-      "brier": 0.5904,
-      "logloss": 0.9941,
-      "rps": 0.208
+      "n": 591,
+      "acc_1x2": 52.1151,
+      "acc_ou": 53.1303,
+      "acc_score": 8.9679,
+      "brier": 0.5909,
+      "logloss": 0.9946,
+      "rps": 0.2084
     }
   },
   "by_competition": {
@@ -46,11 +46,11 @@
       },
       {
         "competition": "PD",
-        "n": 134,
-        "acc_1x2": 52.9851,
-        "acc_ou": 63.4328,
-        "acc_score": 10.4478,
-        "rps": 0.1979
+        "n": 135,
+        "acc_1x2": 52.5926,
+        "acc_ou": 63.7037,
+        "acc_score": 10.3704,
+        "rps": 0.1999
       },
       {
         "competition": "PL",
@@ -88,11 +88,11 @@
       },
       {
         "competition": "PD",
-        "n": 135,
-        "acc_1x2": 51.8519,
-        "acc_ou": 53.3333,
-        "acc_score": 13.3333,
-        "rps": 0.2028
+        "n": 136,
+        "acc_1x2": 51.4706,
+        "acc_ou": 53.6765,
+        "acc_score": 13.2353,
+        "rps": 0.2043
       },
       {
         "competition": "PL",
@@ -3647,6 +3647,12 @@
         "n": 589,
         "acc_1x2": 51.1036,
         "rps": 0.211
+      },
+      {
+        "date": "2026-11-29",
+        "n": 590,
+        "acc_1x2": 51.0169,
+        "rps": 0.2115
       }
     ],
     "elo-v1": [
@@ -7189,6 +7195,12 @@
         "n": 590,
         "acc_1x2": 52.2034,
         "rps": 0.208
+      },
+      {
+        "date": "2026-11-29",
+        "n": 591,
+        "acc_1x2": 52.1151,
+        "rps": 0.2084
       }
     ]
   },
@@ -8156,6 +8168,25 @@
   ],
   "recent": [
     {
+      "utc_date": "2026-11-29T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla FC",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/559.png",
+      "p_home": 0.5606,
+      "p_draw": 0.2157,
+      "p_away": 0.2237,
+      "pick_1x2": "H",
+      "actual_1x2": "A",
+      "correct_1x2": 0,
+      "correct_ou": 1,
+      "correct_score": 0,
+      "home_goals": 2,
+      "away_goals": 4,
+      "rps_1x2": 0.4584
+    },
+    {
       "utc_date": "2026-11-29T19:45:00Z",
       "competition": "SA",
       "home_team": "Como 1907",
@@ -9085,30 +9116,11 @@
       "home_goals": 4,
       "away_goals": 4,
       "rps_1x2": 0.2165
-    },
-    {
-      "utc_date": "2026-11-22T19:45:00Z",
-      "competition": "FL1",
-      "home_team": "Marseille",
-      "away_team": "Le Mans",
-      "home_crest": "https://crests.football-data.org/516.png",
-      "away_crest": "https://crests.football-data.org/535.png",
-      "p_home": 0.7319,
-      "p_draw": 0.1592,
-      "p_away": 0.1089,
-      "pick_1x2": "H",
-      "actual_1x2": "A",
-      "correct_1x2": 0,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 3,
-      "rps_1x2": 0.6648
     }
   ],
   "counts": {
     "predictions": 654,
-    "evaluated": 589,
-    "pending": 65
+    "evaluated": 590,
+    "pending": 64
   }
 }
