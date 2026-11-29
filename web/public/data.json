@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:01:09.825844+00:00",
+  "generated_at": "2026-11-29T01:01:09.617253+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -6966,51 +6966,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-11-28T15:00:00Z",
-      "competition": "PL",
-      "home_team": "Leeds United",
-      "away_team": "Coventry City",
-      "home_crest": "https://crests.football-data.org/341.png",
-      "away_crest": "https://crests.football-data.org/1076.png",
-      "p_home": 0.5997,
-      "p_draw": 0.235,
-      "p_away": 0.1652,
-      "pick_1x2": "H",
-      "p_over25": 0.516,
-      "pred_home_goals": 1,
-      "pred_away_goals": 0
-    },
-    {
-      "utc_date": "2026-11-28T15:00:00Z",
-      "competition": "PL",
-      "home_team": "Man United",
-      "away_team": "Brentford",
-      "home_crest": "https://crests.football-data.org/66.png",
-      "away_crest": "https://crests.football-data.org/402.png",
-      "p_home": 0.4189,
-      "p_draw": 0.2445,
-      "p_away": 0.3366,
-      "pick_1x2": "H",
-      "p_over25": 0.6279,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-11-28T17:30:00Z",
-      "competition": "PL",
-      "home_team": "Ipswich Town",
-      "away_team": "Aston Villa",
-      "home_crest": "https://crests.football-data.org/349.png",
-      "away_crest": "https://crests.football-data.org/58.png",
-      "p_home": 0.353,
-      "p_draw": 0.2153,
-      "p_away": 0.4318,
-      "pick_1x2": "A",
-      "p_over25": 0.762,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-11-29T11:30:00Z",
       "competition": "SA",
       "home_team": "Udinese",
@@ -8420,8 +8375,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 2,
       "rps_1x2": 0.1555
     },
     {
@@ -8515,8 +8470,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 3,
+      "away_goals": 0,
       "rps_1x2": 0.0938
     },
     {
@@ -8534,8 +8489,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 0,
+      "away_goals": 4,
       "rps_1x2": 0.3078
     },
     {
