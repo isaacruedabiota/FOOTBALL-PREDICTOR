@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:01:10.950859+00:00",
+  "generated_at": "2026-11-29T09:01:09.455392+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -6966,51 +6966,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-11-28T14:00:00Z",
-      "competition": "SA",
-      "home_team": "Frosinone",
-      "away_team": "Parma",
-      "home_crest": "https://crests.football-data.org/470.png",
-      "away_crest": "https://crests.football-data.org/112.png",
-      "p_home": 0.6841,
-      "p_draw": 0.1786,
-      "p_away": 0.1373,
-      "pick_1x2": "H",
-      "p_over25": 0.5855,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
-    {
-      "utc_date": "2026-11-28T17:00:00Z",
-      "competition": "SA",
-      "home_team": "Torino",
-      "away_team": "Lazio",
-      "home_crest": "https://crests.football-data.org/586.png",
-      "away_crest": "https://crests.football-data.org/110.png",
-      "p_home": 0.2208,
-      "p_draw": 0.2221,
-      "p_away": 0.5571,
-      "pick_1x2": "A",
-      "p_over25": 0.525,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-11-28T19:45:00Z",
-      "competition": "SA",
-      "home_team": "Inter",
-      "away_team": "Genoa",
-      "home_crest": "https://crests.football-data.org/108.png",
-      "away_crest": "https://crests.football-data.org/107.png",
-      "p_home": 0.7358,
-      "p_draw": 0.1538,
-      "p_away": 0.1104,
-      "pick_1x2": "H",
-      "p_over25": 0.6399,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
-    {
       "utc_date": "2026-11-29T11:30:00Z",
       "competition": "SA",
       "home_team": "Udinese",
@@ -8306,8 +8261,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 4,
+      "away_goals": 0,
       "rps_1x2": 0.041
     },
     {
@@ -8458,8 +8413,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 2,
       "rps_1x2": 0.1225
     },
     {
@@ -8629,8 +8584,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 3,
+      "away_goals": 0,
       "rps_1x2": 0.0593
     },
     {
