@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:01:10.524147+00:00",
+  "generated_at": "2026-11-30T22:01:20.063825+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,21 +8,21 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 591,
-      "acc_1x2": 51.0998,
-      "acc_ou": 58.3756,
-      "acc_score": 10.4907,
-      "brier": 0.6006,
-      "logloss": 1.018,
-      "rps": 0.2113
+      "n": 592,
+      "acc_1x2": 51.1824,
+      "acc_ou": 58.4459,
+      "acc_score": 10.6419,
+      "brier": 0.6002,
+      "logloss": 1.0173,
+      "rps": 0.2112
     },
     "elo-v1": {
-      "n": 592,
-      "acc_1x2": 52.1959,
-      "acc_ou": 53.0405,
-      "acc_score": 8.9527,
-      "brier": 0.5908,
-      "logloss": 0.9944,
+      "n": 593,
+      "acc_1x2": 52.2766,
+      "acc_ou": 53.1197,
+      "acc_score": 8.9376,
+      "brier": 0.5905,
+      "logloss": 0.994,
       "rps": 0.2084
     }
   },
@@ -62,11 +62,11 @@
       },
       {
         "competition": "SA",
-        "n": 129,
-        "acc_1x2": 58.9147,
-        "acc_ou": 50.3876,
-        "acc_score": 10.8527,
-        "rps": 0.191
+        "n": 130,
+        "acc_1x2": 59.2308,
+        "acc_ou": 50.7692,
+        "acc_score": 11.5385,
+        "rps": 0.1905
       }
     ],
     "elo-v1": [
@@ -104,11 +104,11 @@
       },
       {
         "competition": "SA",
-        "n": 129,
-        "acc_1x2": 60.4651,
-        "acc_ou": 39.5349,
-        "acc_score": 7.7519,
-        "rps": 0.1925
+        "n": 130,
+        "acc_1x2": 60.7692,
+        "acc_ou": 40.0,
+        "acc_score": 7.6923,
+        "rps": 0.1926
       }
     ]
   },
@@ -3659,6 +3659,12 @@
         "n": 591,
         "acc_1x2": 51.0998,
         "rps": 0.2113
+      },
+      {
+        "date": "2026-11-30",
+        "n": 592,
+        "acc_1x2": 51.1824,
+        "rps": 0.2112
       }
     ],
     "elo-v1": [
@@ -7213,6 +7219,12 @@
         "n": 592,
         "acc_1x2": 52.1959,
         "rps": 0.2084
+      },
+      {
+        "date": "2026-11-30",
+        "n": 593,
+        "acc_1x2": 52.2766,
+        "rps": 0.2084
       }
     ]
   },
@@ -8134,6 +8146,25 @@
     }
   ],
   "recent": [
+    {
+      "utc_date": "2026-11-30T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Cagliari",
+      "away_team": "Milan",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/98.png",
+      "p_home": 0.2124,
+      "p_draw": 0.2417,
+      "p_away": 0.546,
+      "pick_1x2": "A",
+      "actual_1x2": "A",
+      "correct_1x2": 1,
+      "correct_ou": 1,
+      "correct_score": 1,
+      "home_goals": 0,
+      "away_goals": 1,
+      "rps_1x2": 0.1256
+    },
     {
       "utc_date": "2026-11-30T17:30:00Z",
       "competition": "SA",
@@ -9064,30 +9095,11 @@
       "home_goals": 3,
       "away_goals": 0,
       "rps_1x2": 0.3149
-    },
-    {
-      "utc_date": "2026-11-22T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Getafe",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/82.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.1812,
-      "p_draw": 0.3284,
-      "p_away": 0.4904,
-      "pick_1x2": "A",
-      "actual_1x2": "A",
-      "correct_1x2": 1,
-      "correct_ou": 0,
-      "correct_score": 0,
-      "home_goals": 0,
-      "away_goals": 3,
-      "rps_1x2": 0.1463
     }
   ],
   "counts": {
     "predictions": 654,
-    "evaluated": 591,
-    "pending": 63
+    "evaluated": 592,
+    "pending": 62
   }
 }
