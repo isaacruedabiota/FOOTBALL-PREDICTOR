@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:01:17.257175+00:00",
+  "generated_at": "2026-12-01T00:01:10.590351+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7242,36 +7242,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-11-30T17:30:00Z",
-      "competition": "SA",
-      "home_team": "Lecce",
-      "away_team": "Atalanta",
-      "home_crest": "https://crests.football-data.org/5890.png",
-      "away_crest": "https://crests.football-data.org/102.png",
-      "p_home": 0.2291,
-      "p_draw": 0.2409,
-      "p_away": 0.53,
-      "pick_1x2": "A",
-      "p_over25": 0.4551,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-11-30T19:45:00Z",
-      "competition": "SA",
-      "home_team": "Cagliari",
-      "away_team": "Milan",
-      "home_crest": "https://crests.football-data.org/104.png",
-      "away_crest": "https://crests.football-data.org/98.png",
-      "p_home": 0.2124,
-      "p_draw": 0.2417,
-      "p_away": 0.546,
-      "pick_1x2": "A",
-      "p_over25": 0.4359,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-01T20:00:00Z",
       "competition": "PL",
       "home_team": "Coventry City",
@@ -8222,8 +8192,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 1,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 0,
+      "away_goals": 1,
       "rps_1x2": 0.1256
     },
     {
@@ -8241,8 +8211,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 2,
       "rps_1x2": 0.1367
     },
     {
