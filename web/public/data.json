@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:01:09.559721+00:00",
+  "generated_at": "2026-12-02T18:01:09.324084+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8392,6 +8392,51 @@
       "p_over25": 0.4769,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T17:30:00Z",
+      "competition": "PL",
+      "home_team": "Man City",
+      "away_team": "Chelsea",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/61.png",
+      "p_home": 0.6804,
+      "p_draw": 0.173,
+      "p_away": 0.1466,
+      "pick_1x2": "H",
+      "p_over25": 0.7502,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Málaga",
+      "away_team": "Barça",
+      "home_crest": "https://crests.football-data.org/84.png",
+      "away_crest": "https://crests.football-data.org/81.png",
+      "p_home": 0.0247,
+      "p_draw": 0.0589,
+      "p_away": 0.9164,
+      "pick_1x2": "A",
+      "p_over25": 0.8682,
+      "pred_home_goals": 0,
+      "pred_away_goals": 4
+    },
+    {
+      "utc_date": "2026-12-12T17:30:00Z",
+      "competition": "BL1",
+      "home_team": "M'gladbach",
+      "away_team": "Frankfurt",
+      "home_crest": "https://crests.football-data.org/18.png",
+      "away_crest": "https://crests.football-data.org/19.png",
+      "p_home": 0.4031,
+      "p_draw": 0.229,
+      "p_away": 0.3679,
+      "pick_1x2": "H",
+      "p_over25": 0.6716,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9347,8 +9392,8 @@
     }
   ],
   "counts": {
-    "predictions": 670,
+    "predictions": 673,
     "evaluated": 594,
-    "pending": 76
+    "pending": 79
   }
 }
