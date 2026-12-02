@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:01:09.883094+00:00",
+  "generated_at": "2026-12-02T16:01:08.422314+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8347,6 +8347,21 @@
       "p_over25": 0.4113,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Villarreal",
+      "away_team": "Rayo Vallecano",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/87.png",
+      "p_home": 0.5752,
+      "p_draw": 0.2434,
+      "p_away": 0.1814,
+      "pick_1x2": "H",
+      "p_over25": 0.5176,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9302,8 +9317,8 @@
     }
   ],
   "counts": {
-    "predictions": 667,
+    "predictions": 668,
     "evaluated": 594,
-    "pending": 73
+    "pending": 74
   }
 }
