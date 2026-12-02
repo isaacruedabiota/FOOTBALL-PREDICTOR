@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:01:09.164270+00:00",
+  "generated_at": "2026-12-02T21:01:10.017400+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7265,81 +7265,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-02T20:15:00Z",
-      "competition": "PL",
-      "home_team": "Aston Villa",
-      "away_team": "Everton",
-      "home_crest": "https://crests.football-data.org/58.png",
-      "away_crest": "https://crests.football-data.org/62.png",
-      "p_home": 0.4551,
-      "p_draw": 0.2768,
-      "p_away": 0.2682,
-      "pick_1x2": "H",
-      "p_over25": 0.4875,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-02T20:15:00Z",
-      "competition": "PL",
-      "home_team": "Brentford",
-      "away_team": "Arsenal",
-      "home_crest": "https://crests.football-data.org/402.png",
-      "away_crest": "https://crests.football-data.org/57.png",
-      "p_home": 0.2205,
-      "p_draw": 0.297,
-      "p_away": 0.4825,
-      "pick_1x2": "A",
-      "p_over25": 0.3854,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-02T20:15:00Z",
-      "competition": "PL",
-      "home_team": "Newcastle",
-      "away_team": "Man United",
-      "home_crest": "https://crests.football-data.org/67.png",
-      "away_crest": "https://crests.football-data.org/66.png",
-      "p_home": 0.3867,
-      "p_draw": 0.2382,
-      "p_away": 0.3751,
-      "pick_1x2": "H",
-      "p_over25": 0.6796,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-02T20:15:00Z",
-      "competition": "PL",
-      "home_team": "Bournemouth",
-      "away_team": "Brighton Hove",
-      "home_crest": "https://crests.football-data.org/bournemouth.png",
-      "away_crest": "https://crests.football-data.org/397.png",
-      "p_home": 0.3005,
-      "p_draw": 0.2758,
-      "p_away": 0.4237,
-      "pick_1x2": "A",
-      "p_over25": 0.507,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-02T20:30:00Z",
-      "competition": "PD",
-      "home_team": "Barça",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/81.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.6902,
-      "p_draw": 0.1734,
-      "p_away": 0.1364,
-      "pick_1x2": "H",
-      "p_over25": 0.7285,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
     {
       "utc_date": "2026-12-03T20:00:00Z",
       "competition": "PL",
