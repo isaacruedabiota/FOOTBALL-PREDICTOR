@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:01:09.324084+00:00",
+  "generated_at": "2026-12-02T19:01:08.574497+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7253,21 +7253,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-02T18:00:00Z",
-      "competition": "PD",
-      "home_team": "Real Sociedad",
-      "away_team": "Real Madrid",
-      "home_crest": "https://crests.football-data.org/92.png",
-      "away_crest": "https://crests.football-data.org/86.png",
-      "p_home": 0.1736,
-      "p_draw": 0.1977,
-      "p_away": 0.6286,
-      "pick_1x2": "A",
-      "p_over25": 0.6989,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
     {
       "utc_date": "2026-12-02T19:30:00Z",
       "competition": "PL",
