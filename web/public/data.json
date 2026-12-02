@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:01:08.722109+00:00",
+  "generated_at": "2026-12-02T15:01:09.883094+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8242,6 +8242,111 @@
       "p_over25": 0.2635,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-12T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "SC Paderborn",
+      "away_team": "Elversberg",
+      "home_crest": "https://crests.football-data.org/29.png",
+      "away_crest": "https://crests.football-data.org/719.png",
+      "p_home": 0.6157,
+      "p_draw": 0.1921,
+      "p_away": 0.1922,
+      "pick_1x2": "H",
+      "p_over25": 0.711,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Stuttgart",
+      "away_team": "Union Berlin",
+      "home_crest": "https://crests.football-data.org/10.png",
+      "away_crest": "https://crests.football-data.org/28.png",
+      "p_home": 0.7544,
+      "p_draw": 0.1528,
+      "p_away": 0.0928,
+      "pick_1x2": "H",
+      "p_over25": 0.6662,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-12T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Dortmund",
+      "away_team": "Augsburg",
+      "home_crest": "https://crests.football-data.org/4.png",
+      "away_crest": "https://crests.football-data.org/16.png",
+      "p_home": 0.6825,
+      "p_draw": 0.1894,
+      "p_away": 0.1281,
+      "pick_1x2": "H",
+      "p_over25": 0.5954,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-12T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "1. FC Köln",
+      "away_team": "RB Leipzig",
+      "home_crest": "https://crests.football-data.org/1.png",
+      "away_crest": "https://crests.football-data.org/721.png",
+      "p_home": 0.2716,
+      "p_draw": 0.2195,
+      "p_away": 0.509,
+      "pick_1x2": "A",
+      "p_over25": 0.6742,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Ipswich Town",
+      "away_team": "Newcastle",
+      "home_crest": "https://crests.football-data.org/349.png",
+      "away_crest": "https://crests.football-data.org/67.png",
+      "p_home": 0.3196,
+      "p_draw": 0.2399,
+      "p_away": 0.4405,
+      "pick_1x2": "A",
+      "p_over25": 0.6485,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Liverpool",
+      "away_team": "Leeds United",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/341.png",
+      "p_home": 0.4664,
+      "p_draw": 0.2828,
+      "p_away": 0.2508,
+      "pick_1x2": "H",
+      "p_over25": 0.4403,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "home_crest": "https://crests.football-data.org/63.png",
+      "away_crest": "https://crests.football-data.org/402.png",
+      "p_home": 0.257,
+      "p_draw": 0.2924,
+      "p_away": 0.4506,
+      "pick_1x2": "A",
+      "p_over25": 0.4113,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9197,8 +9302,8 @@
     }
   ],
   "counts": {
-    "predictions": 660,
+    "predictions": 667,
     "evaluated": 594,
-    "pending": 66
+    "pending": 73
   }
 }
