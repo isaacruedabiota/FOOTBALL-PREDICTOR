@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:01:09.321522+00:00",
+  "generated_at": "2026-12-02T01:01:08.506351+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7254,21 +7254,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-01T20:00:00Z",
-      "competition": "PL",
-      "home_team": "Coventry City",
-      "away_team": "Ipswich Town",
-      "home_crest": "https://crests.football-data.org/1076.png",
-      "away_crest": "https://crests.football-data.org/349.png",
-      "p_home": 0.462,
-      "p_draw": 0.2129,
-      "p_away": 0.325,
-      "pick_1x2": "H",
-      "p_over25": 0.7769,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-02T18:00:00Z",
       "competition": "PD",
       "home_team": "Real Sociedad",
@@ -8245,8 +8230,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 0,
       "rps_1x2": 0.1975
     },
     {
