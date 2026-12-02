@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:01:08.586672+00:00",
+  "generated_at": "2026-12-02T13:01:10.023227+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8212,6 +8212,21 @@
       "p_over25": 0.5714,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Levante",
+      "away_team": "Alavés",
+      "home_crest": "https://crests.football-data.org/88.png",
+      "away_crest": "https://crests.football-data.org/263.png",
+      "p_home": 0.368,
+      "p_draw": 0.2701,
+      "p_away": 0.3619,
+      "pick_1x2": "H",
+      "p_over25": 0.5307,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9167,8 +9182,8 @@
     }
   ],
   "counts": {
-    "predictions": 658,
+    "predictions": 659,
     "evaluated": 594,
-    "pending": 64
+    "pending": 65
   }
 }
