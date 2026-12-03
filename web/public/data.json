@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:01:08.675765+00:00",
+  "generated_at": "2026-12-03T13:01:08.848197+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8512,6 +8512,21 @@
       "p_over25": 0.5381,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Atleti",
+      "away_team": "Valencia",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/95.png",
+      "p_home": 0.6811,
+      "p_draw": 0.2134,
+      "p_away": 0.1055,
+      "pick_1x2": "H",
+      "p_over25": 0.4871,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9467,8 +9482,8 @@
     }
   ],
   "counts": {
-    "predictions": 680,
+    "predictions": 681,
     "evaluated": 604,
-    "pending": 76
+    "pending": 77
   }
 }
