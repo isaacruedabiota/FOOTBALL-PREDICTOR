@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:01:08.848197+00:00",
+  "generated_at": "2026-12-03T14:01:09.562387+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8527,6 +8527,81 @@
       "p_over25": 0.4871,
       "pred_home_goals": 2,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Inter",
+      "away_team": "Torino",
+      "home_crest": "https://crests.football-data.org/108.png",
+      "away_crest": "https://crests.football-data.org/586.png",
+      "p_home": 0.8043,
+      "p_draw": 0.1132,
+      "p_away": 0.0825,
+      "pick_1x2": "H",
+      "p_over25": 0.7884,
+      "pred_home_goals": 3,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T14:00:00Z",
+      "competition": "FL1",
+      "home_team": "Lorient",
+      "away_team": "Lille",
+      "home_crest": "https://crests.football-data.org/525.png",
+      "away_crest": "https://crests.football-data.org/521.png",
+      "p_home": 0.2829,
+      "p_draw": 0.3584,
+      "p_away": 0.3588,
+      "pick_1x2": "A",
+      "p_over25": 0.2308,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Sunderland",
+      "away_team": "Nottingham",
+      "home_crest": "https://crests.football-data.org/71.png",
+      "away_crest": "https://crests.football-data.org/351.png",
+      "p_home": 0.3124,
+      "p_draw": 0.3285,
+      "p_away": 0.3592,
+      "pick_1x2": "A",
+      "p_over25": 0.3426,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Brighton Hove",
+      "away_team": "Everton",
+      "home_crest": "https://crests.football-data.org/397.png",
+      "away_crest": "https://crests.football-data.org/62.png",
+      "p_home": 0.6113,
+      "p_draw": 0.254,
+      "p_away": 0.1347,
+      "pick_1x2": "H",
+      "p_over25": 0.4314,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Arsenal",
+      "away_team": "Bournemouth",
+      "home_crest": "https://crests.football-data.org/57.png",
+      "away_crest": "https://crests.football-data.org/bournemouth.png",
+      "p_home": 0.5914,
+      "p_draw": 0.2604,
+      "p_away": 0.1482,
+      "pick_1x2": "H",
+      "p_over25": 0.4328,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9482,8 +9557,8 @@
     }
   ],
   "counts": {
-    "predictions": 681,
+    "predictions": 686,
     "evaluated": 604,
-    "pending": 77
+    "pending": 82
   }
 }
