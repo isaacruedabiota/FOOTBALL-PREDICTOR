@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:01:09.562387+00:00",
+  "generated_at": "2026-12-03T15:01:08.703643+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8602,6 +8602,21 @@
       "p_over25": 0.4328,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Mainz",
+      "away_team": "Freiburg",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/17.png",
+      "p_home": 0.3573,
+      "p_draw": 0.2423,
+      "p_away": 0.4004,
+      "pick_1x2": "A",
+      "p_over25": 0.6066,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9557,8 +9572,8 @@
     }
   ],
   "counts": {
-    "predictions": 686,
+    "predictions": 687,
     "evaluated": 604,
-    "pending": 82
+    "pending": 83
   }
 }
