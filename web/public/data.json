@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:01:08.461572+00:00",
+  "generated_at": "2026-12-03T20:01:08.476787+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8737,6 +8737,51 @@
       "p_over25": 0.6859,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Napoli",
+      "away_team": "Milan",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/98.png",
+      "p_home": 0.3849,
+      "p_draw": 0.2671,
+      "p_away": 0.348,
+      "pick_1x2": "H",
+      "p_over25": 0.4218,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Olympique Lyon",
+      "away_team": "Marseille",
+      "home_crest": "https://crests.football-data.org/523.png",
+      "away_crest": "https://crests.football-data.org/516.png",
+      "p_home": 0.4265,
+      "p_draw": 0.2576,
+      "p_away": 0.3159,
+      "pick_1x2": "H",
+      "p_over25": 0.5533,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Real Madrid",
+      "away_team": "Osasuna",
+      "home_crest": "https://crests.football-data.org/86.png",
+      "away_crest": "https://crests.football-data.org/79.png",
+      "p_home": 0.8308,
+      "p_draw": 0.1221,
+      "p_away": 0.047,
+      "pick_1x2": "H",
+      "p_over25": 0.6618,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9692,8 +9737,8 @@
     }
   ],
   "counts": {
-    "predictions": 695,
+    "predictions": 698,
     "evaluated": 604,
-    "pending": 91
+    "pending": 94
   }
 }
