@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:01:08.703643+00:00",
+  "generated_at": "2026-12-03T16:01:08.487965+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8617,6 +8617,21 @@
       "p_over25": 0.6066,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Deportivo",
+      "away_team": "Athletic",
+      "home_crest": "https://crests.football-data.org/560.png",
+      "away_crest": "https://crests.football-data.org/77.png",
+      "p_home": 0.3567,
+      "p_draw": 0.2774,
+      "p_away": 0.3659,
+      "pick_1x2": "A",
+      "p_over25": 0.5014,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9572,8 +9587,8 @@
     }
   ],
   "counts": {
-    "predictions": 687,
+    "predictions": 688,
     "evaluated": 604,
-    "pending": 83
+    "pending": 84
   }
 }
