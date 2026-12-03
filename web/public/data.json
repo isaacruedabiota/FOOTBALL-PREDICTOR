@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:01:09.032140+00:00",
+  "generated_at": "2026-12-03T03:01:08.367083+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7374,36 +7374,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-02T18:00:00Z",
-      "competition": "PD",
-      "home_team": "Real Sociedad",
-      "away_team": "Real Madrid",
-      "home_crest": "https://crests.football-data.org/92.png",
-      "away_crest": "https://crests.football-data.org/86.png",
-      "p_home": 0.1736,
-      "p_draw": 0.1977,
-      "p_away": 0.6286,
-      "pick_1x2": "A",
-      "p_over25": 0.6989,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
-    {
-      "utc_date": "2026-12-02T20:30:00Z",
-      "competition": "PD",
-      "home_team": "Barça",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/81.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.6902,
-      "p_draw": 0.1734,
-      "p_away": 0.1364,
-      "pick_1x2": "H",
-      "p_over25": 0.7285,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-03T20:00:00Z",
       "competition": "PL",
       "home_team": "Tottenham",
@@ -8545,8 +8515,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 1,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 1,
       "rps_1x2": 0.0573
     },
     {
@@ -8716,8 +8686,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 0,
+      "away_goals": 4,
       "rps_1x2": 0.084
     },
     {
