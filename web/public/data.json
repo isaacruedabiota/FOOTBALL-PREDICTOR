@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:01:08.814287+00:00",
+  "generated_at": "2026-12-03T12:01:08.675765+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8497,6 +8497,21 @@
       "p_over25": 0.7749,
       "pred_home_goals": 2,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T11:30:00Z",
+      "competition": "SA",
+      "home_team": "Lazio",
+      "away_team": "Roma",
+      "home_crest": "https://crests.football-data.org/110.png",
+      "away_crest": "https://crests.football-data.org/100.png",
+      "p_home": 0.281,
+      "p_draw": 0.2338,
+      "p_away": 0.4852,
+      "pick_1x2": "A",
+      "p_over25": 0.5381,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9452,8 +9467,8 @@
     }
   ],
   "counts": {
-    "predictions": 679,
+    "predictions": 680,
     "evaluated": 604,
-    "pending": 75
+    "pending": 76
   }
 }
