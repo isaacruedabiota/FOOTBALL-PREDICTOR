@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:01:09.373002+00:00",
+  "generated_at": "2026-12-03T19:01:08.461572+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8707,6 +8707,36 @@
       "p_over25": 0.4299,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-13T18:30:00Z",
+      "competition": "BL1",
+      "home_team": "Bremen",
+      "away_team": "Leverkusen",
+      "home_crest": "https://crests.football-data.org/12.png",
+      "away_crest": "https://crests.football-data.org/3.png",
+      "p_home": 0.3433,
+      "p_draw": 0.2252,
+      "p_away": 0.4315,
+      "pick_1x2": "A",
+      "p_over25": 0.6853,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-13T19:00:00Z",
+      "competition": "PL",
+      "home_team": "Crystal Palace",
+      "away_team": "Man United",
+      "home_crest": "https://crests.football-data.org/354.png",
+      "away_crest": "https://crests.football-data.org/66.png",
+      "p_home": 0.3231,
+      "p_draw": 0.2373,
+      "p_away": 0.4395,
+      "pick_1x2": "A",
+      "p_over25": 0.6859,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9662,8 +9692,8 @@
     }
   ],
   "counts": {
-    "predictions": 693,
+    "predictions": 695,
     "evaluated": 604,
-    "pending": 89
+    "pending": 91
   }
 }
