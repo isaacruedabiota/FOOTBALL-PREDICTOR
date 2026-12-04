@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:01:08.254428+00:00",
+  "generated_at": "2026-12-04T20:01:09.973438+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7401,36 +7401,6 @@
       "pred_away_goals": 0
     },
     {
-      "utc_date": "2026-12-04T19:45:00Z",
-      "competition": "SA",
-      "home_team": "Bologna",
-      "away_team": "Roma",
-      "home_crest": "https://crests.football-data.org/103.png",
-      "away_crest": "https://crests.football-data.org/100.png",
-      "p_home": 0.1863,
-      "p_draw": 0.2003,
-      "p_away": 0.6134,
-      "pick_1x2": "A",
-      "p_over25": 0.5743,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-04T19:45:00Z",
-      "competition": "FL1",
-      "home_team": "Toulouse",
-      "away_team": "PSG",
-      "home_crest": "https://crests.football-data.org/511.png",
-      "away_crest": "https://crests.football-data.org/524.png",
-      "p_home": 0.2062,
-      "p_draw": 0.2419,
-      "p_away": 0.5519,
-      "pick_1x2": "A",
-      "p_over25": 0.5491,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-04T20:00:00Z",
       "competition": "PD",
       "home_team": "Alavés",
@@ -8794,6 +8764,51 @@
       "p_over25": 0.4914,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-14T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Juventus",
+      "away_team": "Monza",
+      "home_crest": "https://crests.football-data.org/109.png",
+      "away_crest": "https://crests.football-data.org/5911.png",
+      "p_home": 0.6775,
+      "p_draw": 0.1658,
+      "p_away": 0.1567,
+      "pick_1x2": "H",
+      "p_over25": 0.7128,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-14T20:00:00Z",
+      "competition": "PL",
+      "home_team": "Hull City",
+      "away_team": "Tottenham",
+      "home_crest": "https://crests.football-data.org/322.png",
+      "away_crest": "https://crests.football-data.org/73.png",
+      "p_home": 0.4614,
+      "p_draw": 0.318,
+      "p_away": 0.2206,
+      "pick_1x2": "H",
+      "p_over25": 0.3436,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-14T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Espanyol",
+      "away_team": "Celta",
+      "home_crest": "https://crests.football-data.org/80.png",
+      "away_crest": "https://crests.football-data.org/558.png",
+      "p_home": 0.3489,
+      "p_draw": 0.3497,
+      "p_away": 0.3014,
+      "pick_1x2": "D",
+      "p_over25": 0.2655,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9749,8 +9764,8 @@
     }
   ],
   "counts": {
-    "predictions": 699,
+    "predictions": 702,
     "evaluated": 605,
-    "pending": 94
+    "pending": 97
   }
 }
