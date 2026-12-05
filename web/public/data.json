@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:01:08.146332+00:00",
+  "generated_at": "2026-12-05T21:01:08.498339+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7649,36 +7649,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-05T20:00:00Z",
-      "competition": "PL",
-      "home_team": "Brentford",
-      "away_team": "Man City",
-      "home_crest": "https://crests.football-data.org/402.png",
-      "away_crest": "https://crests.football-data.org/65.png",
-      "p_home": 0.3768,
-      "p_draw": 0.2636,
-      "p_away": 0.3597,
-      "pick_1x2": "H",
-      "p_over25": 0.5657,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-05T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Barça",
-      "away_team": "Celta",
-      "home_crest": "https://crests.football-data.org/81.png",
-      "away_crest": "https://crests.football-data.org/558.png",
-      "p_home": 0.8137,
-      "p_draw": 0.1261,
-      "p_away": 0.0602,
-      "pick_1x2": "H",
-      "p_over25": 0.712,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
     {
       "utc_date": "2026-12-06T11:30:00Z",
       "competition": "SA",
