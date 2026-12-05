@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:01:09.110350+00:00",
+  "generated_at": "2026-12-05T15:01:10.575226+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7434,19 +7434,19 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-05T14:00:00Z",
-      "competition": "SA",
-      "home_team": "Monza",
-      "away_team": "Como 1907",
-      "home_crest": "https://crests.football-data.org/5911.png",
-      "away_crest": "https://crests.football-data.org/7397.png",
-      "p_home": 0.1465,
-      "p_draw": 0.1702,
-      "p_away": 0.6833,
+      "utc_date": "2026-12-05T12:30:00Z",
+      "competition": "PL",
+      "home_team": "Chelsea",
+      "away_team": "Liverpool",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/64.png",
+      "p_home": 0.3373,
+      "p_draw": 0.2431,
+      "p_away": 0.4196,
       "pick_1x2": "A",
-      "p_over25": 0.6491,
-      "pred_home_goals": 0,
-      "pred_away_goals": 2
+      "p_over25": 0.6503,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     },
     {
       "utc_date": "2026-12-05T14:30:00Z",
