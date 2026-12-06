@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:01:10.865648+00:00",
+  "generated_at": "2026-12-06T00:01:10.722272+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7734,94 +7734,49 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-05T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "Union Berlin",
-      "away_team": "HSV",
-      "home_crest": "https://crests.football-data.org/28.png",
-      "away_crest": "https://crests.football-data.org/7.png",
-      "p_home": 0.4526,
-      "p_draw": 0.2445,
-      "p_away": 0.303,
-      "pick_1x2": "H",
-      "p_over25": 0.495,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
+      "utc_date": "2026-12-05T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Monza",
+      "away_team": "Como 1907",
+      "home_crest": "https://crests.football-data.org/5911.png",
+      "away_crest": "https://crests.football-data.org/7397.png",
+      "p_home": 0.1465,
+      "p_draw": 0.1702,
+      "p_away": 0.6833,
+      "pick_1x2": "A",
+      "p_over25": 0.6491,
+      "pred_home_goals": 0,
+      "pred_away_goals": 2
     },
     {
-      "utc_date": "2026-12-05T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "Leverkusen",
-      "away_team": "M'gladbach",
-      "home_crest": "https://crests.football-data.org/3.png",
-      "away_crest": "https://crests.football-data.org/18.png",
-      "p_home": 0.7656,
-      "p_draw": 0.1321,
-      "p_away": 0.1023,
+      "utc_date": "2026-12-05T17:00:00Z",
+      "competition": "SA",
+      "home_team": "Frosinone",
+      "away_team": "Inter",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/108.png",
+      "p_home": 0.22,
+      "p_draw": 0.153,
+      "p_away": 0.627,
+      "pick_1x2": "A",
+      "p_over25": 0.892,
+      "pred_home_goals": 1,
+      "pred_away_goals": 3
+    },
+    {
+      "utc_date": "2026-12-05T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Napoli",
+      "away_team": "Lecce",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/5890.png",
+      "p_home": 0.6941,
+      "p_draw": 0.1922,
+      "p_away": 0.1137,
       "pick_1x2": "H",
-      "p_over25": 0.7423,
-      "pred_home_goals": 2,
+      "p_over25": 0.4674,
+      "pred_home_goals": 1,
       "pred_away_goals": 0
-    },
-    {
-      "utc_date": "2026-12-05T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "RB Leipzig",
-      "away_team": "Mainz",
-      "home_crest": "https://crests.football-data.org/721.png",
-      "away_crest": "https://crests.football-data.org/15.png",
-      "p_home": 0.7756,
-      "p_draw": 0.1206,
-      "p_away": 0.1037,
-      "pick_1x2": "H",
-      "p_over25": 0.8211,
-      "pred_home_goals": 3,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-05T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "Freiburg",
-      "away_team": "Hoffenheim",
-      "home_crest": "https://crests.football-data.org/17.png",
-      "away_crest": "https://crests.football-data.org/2.png",
-      "p_home": 0.5844,
-      "p_draw": 0.1944,
-      "p_away": 0.2212,
-      "pick_1x2": "H",
-      "p_over25": 0.6682,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-05T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "Augsburg",
-      "away_team": "1. FC Köln",
-      "home_crest": "https://crests.football-data.org/16.png",
-      "away_crest": "https://crests.football-data.org/1.png",
-      "p_home": 0.5758,
-      "p_draw": 0.2002,
-      "p_away": 0.224,
-      "pick_1x2": "H",
-      "p_over25": 0.6405,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-05T17:30:00Z",
-      "competition": "BL1",
-      "home_team": "Frankfurt",
-      "away_team": "Bremen",
-      "home_crest": "https://crests.football-data.org/19.png",
-      "away_crest": "https://crests.football-data.org/12.png",
-      "p_home": 0.4546,
-      "p_draw": 0.2159,
-      "p_away": 0.3295,
-      "pick_1x2": "H",
-      "p_over25": 0.6505,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
     },
     {
       "utc_date": "2026-12-06T11:30:00Z",
@@ -8898,8 +8853,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 0,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.6337
     },
     {
@@ -9031,8 +8986,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 1,
       "rps_1x2": 0.203
     },
     {
@@ -9050,8 +9005,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 4,
-      "away_goals": 4,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.2208
     },
     {
@@ -9183,8 +9138,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 2,
       "rps_1x2": 0.3453
     },
     {
@@ -9202,8 +9157,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 3,
+      "away_goals": 1,
       "rps_1x2": 0.0327
     },
     {
@@ -9221,8 +9176,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 3,
       "rps_1x2": 0.7025
     },
     {
@@ -9240,8 +9195,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 1,
       "rps_1x2": 0.1952
     },
     {
@@ -9259,8 +9214,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 0,
       "rps_1x2": 0.1151
     },
     {
@@ -9278,8 +9233,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.5977
     },
     {
