@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:01:09.497956+00:00",
+  "generated_at": "2026-12-07T22:01:09.505581+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,21 +8,21 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 651,
-      "acc_1x2": 50.6912,
-      "acc_ou": 58.679,
-      "acc_score": 10.5991,
-      "brier": 0.6023,
-      "logloss": 1.0192,
+      "n": 652,
+      "acc_1x2": 50.7669,
+      "acc_ou": 58.589,
+      "acc_score": 10.5828,
+      "brier": 0.6022,
+      "logloss": 1.019,
       "rps": 0.2112
     },
     "elo-v1": {
-      "n": 652,
-      "acc_1x2": 51.6871,
-      "acc_ou": 52.9141,
-      "acc_score": 9.6626,
-      "brier": 0.5949,
-      "logloss": 1.0008,
+      "n": 653,
+      "acc_1x2": 51.7611,
+      "acc_ou": 52.8331,
+      "acc_score": 9.6478,
+      "brier": 0.5947,
+      "logloss": 1.0004,
       "rps": 0.2084
     }
   },
@@ -62,11 +62,11 @@
       },
       {
         "competition": "SA",
-        "n": 139,
-        "acc_1x2": 56.8345,
-        "acc_ou": 51.0791,
-        "acc_score": 11.5108,
-        "rps": 0.1986
+        "n": 140,
+        "acc_1x2": 57.1429,
+        "acc_ou": 50.7143,
+        "acc_score": 11.4286,
+        "rps": 0.1988
       }
     ],
     "elo-v1": [
@@ -104,10 +104,10 @@
       },
       {
         "competition": "SA",
-        "n": 139,
-        "acc_1x2": 58.9928,
-        "acc_ou": 40.2878,
-        "acc_score": 8.6331,
+        "n": 140,
+        "acc_1x2": 59.2857,
+        "acc_ou": 40.0,
+        "acc_score": 8.5714,
         "rps": 0.196
       }
     ]
@@ -4018,6 +4018,12 @@
         "date": "2026-12-07",
         "n": 651,
         "acc_1x2": 50.6912,
+        "rps": 0.2112
+      },
+      {
+        "date": "2026-12-07",
+        "n": 652,
+        "acc_1x2": 50.7669,
         "rps": 0.2112
       }
     ],
@@ -7933,25 +7939,16 @@
         "n": 652,
         "acc_1x2": 51.6871,
         "rps": 0.2084
+      },
+      {
+        "date": "2026-12-07",
+        "n": 653,
+        "acc_1x2": 51.7611,
+        "rps": 0.2084
       }
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-07T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Sevilla FC",
-      "away_team": "Málaga",
-      "home_crest": "https://crests.football-data.org/559.png",
-      "away_crest": "https://crests.football-data.org/84.png",
-      "p_home": 0.6792,
-      "p_draw": 0.2159,
-      "p_away": 0.1049,
-      "pick_1x2": "H",
-      "p_over25": 0.479,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
     {
       "utc_date": "2026-12-09T19:00:00Z",
       "competition": "PD",
@@ -8689,6 +8686,25 @@
     }
   ],
   "recent": [
+    {
+      "utc_date": "2026-12-07T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/104.png",
+      "p_home": 0.4172,
+      "p_draw": 0.2627,
+      "p_away": 0.3201,
+      "pick_1x2": "H",
+      "actual_1x2": "H",
+      "correct_1x2": 1,
+      "correct_ou": 0,
+      "correct_score": 0,
+      "home_goals": 3,
+      "away_goals": 1,
+      "rps_1x2": 0.2211
+    },
     {
       "utc_date": "2026-12-07T17:30:00Z",
       "competition": "SA",
@@ -9619,30 +9635,11 @@
       "home_goals": 2,
       "away_goals": 1,
       "rps_1x2": 0.1844
-    },
-    {
-      "utc_date": "2026-12-02T20:15:00Z",
-      "competition": "PL",
-      "home_team": "Brentford",
-      "away_team": "Arsenal",
-      "home_crest": "https://crests.football-data.org/402.png",
-      "away_crest": "https://crests.football-data.org/57.png",
-      "p_home": 0.2205,
-      "p_draw": 0.297,
-      "p_away": 0.4825,
-      "pick_1x2": "A",
-      "actual_1x2": "D",
-      "correct_1x2": 0,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 1,
-      "rps_1x2": 0.1407
     }
   ],
   "counts": {
     "predictions": 702,
-    "evaluated": 651,
-    "pending": 51
+    "evaluated": 652,
+    "pending": 50
   }
 }
