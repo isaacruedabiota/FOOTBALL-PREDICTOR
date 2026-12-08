@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:01:11.666159+00:00",
+  "generated_at": "2026-12-08T18:01:09.105188+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8695,6 +8695,21 @@
       "p_over25": 0.2655,
       "pred_home_goals": 0,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-18T17:30:00Z",
+      "competition": "SA",
+      "home_team": "Frosinone",
+      "away_team": "Lazio",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/110.png",
+      "p_home": 0.3955,
+      "p_draw": 0.193,
+      "p_away": 0.4115,
+      "pick_1x2": "A",
+      "p_over25": 0.7731,
+      "pred_home_goals": 2,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -9650,8 +9665,8 @@
     }
   ],
   "counts": {
-    "predictions": 702,
+    "predictions": 703,
     "evaluated": 653,
-    "pending": 49
+    "pending": 50
   }
 }
