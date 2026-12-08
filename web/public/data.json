@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:01:10.867193+00:00",
+  "generated_at": "2026-12-08T01:01:09.414383+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7962,6 +7962,36 @@
   },
   "upcoming": [
     {
+      "utc_date": "2026-12-07T17:30:00Z",
+      "competition": "SA",
+      "home_team": "Venezia FC",
+      "away_team": "Sassuolo",
+      "home_crest": "https://crests.football-data.org/454.png",
+      "away_crest": "https://crests.football-data.org/471.png",
+      "p_home": 0.2388,
+      "p_draw": 0.2357,
+      "p_away": 0.5255,
+      "pick_1x2": "A",
+      "p_over25": 0.4817,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-07T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Fiorentina",
+      "away_team": "Cagliari",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/104.png",
+      "p_home": 0.4172,
+      "p_draw": 0.2627,
+      "p_away": 0.3201,
+      "pick_1x2": "H",
+      "p_over25": 0.4207,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
       "utc_date": "2026-12-09T19:00:00Z",
       "competition": "PD",
       "home_team": "Rayo Vallecano",
@@ -8732,8 +8762,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 3,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.2211
     },
     {
@@ -8751,8 +8781,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.4278
     },
     {
