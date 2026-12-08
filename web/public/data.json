@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:01:10.061845+00:00",
+  "generated_at": "2026-12-08T20:01:10.631421+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8710,6 +8710,36 @@
       "p_over25": 0.7731,
       "pred_home_goals": 2,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2026-12-18T19:30:00Z",
+      "competition": "BL1",
+      "home_team": "Bayern",
+      "away_team": "Bremen",
+      "home_crest": "https://crests.football-data.org/5.png",
+      "away_crest": "https://crests.football-data.org/12.png",
+      "p_home": 0.8617,
+      "p_draw": 0.0887,
+      "p_away": 0.0496,
+      "pick_1x2": "H",
+      "p_over25": 0.8147,
+      "pred_home_goals": 3,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-18T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Lecce",
+      "away_team": "Inter",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/108.png",
+      "p_home": 0.1018,
+      "p_draw": 0.1315,
+      "p_away": 0.7667,
+      "pick_1x2": "A",
+      "p_over25": 0.7101,
+      "pred_home_goals": 0,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -9665,8 +9695,8 @@
     }
   ],
   "counts": {
-    "predictions": 703,
+    "predictions": 705,
     "evaluated": 653,
-    "pending": 50
+    "pending": 52
   }
 }
