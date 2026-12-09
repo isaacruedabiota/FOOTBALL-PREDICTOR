@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:01:10.154034+00:00",
+  "generated_at": "2026-12-09T15:01:12.868861+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7962,21 +7962,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-09T19:00:00Z",
-      "competition": "PD",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Athletic",
-      "home_crest": "https://crests.football-data.org/87.png",
-      "away_crest": "https://crests.football-data.org/77.png",
-      "p_home": 0.4661,
-      "p_draw": 0.2802,
-      "p_away": 0.2536,
-      "pick_1x2": "H",
-      "p_over25": 0.4316,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-11T19:30:00Z",
       "competition": "BL1",
       "home_team": "HSV",
@@ -8784,6 +8769,111 @@
       "pick_1x2": "H",
       "p_over25": 0.3865,
       "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Elversberg",
+      "away_team": "HSV",
+      "home_crest": "https://crests.football-data.org/719.png",
+      "away_crest": "https://crests.football-data.org/7.png",
+      "p_home": 0.6083,
+      "p_draw": 0.1924,
+      "p_away": 0.1993,
+      "pick_1x2": "H",
+      "p_over25": 0.7035,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Leverkusen",
+      "away_team": "Frankfurt",
+      "home_crest": "https://crests.football-data.org/3.png",
+      "away_crest": "https://crests.football-data.org/19.png",
+      "p_home": 0.7015,
+      "p_draw": 0.155,
+      "p_away": 0.1435,
+      "pick_1x2": "H",
+      "p_over25": 0.7843,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Mainz",
+      "away_team": "1. FC Köln",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/1.png",
+      "p_home": 0.5343,
+      "p_draw": 0.2259,
+      "p_away": 0.2398,
+      "pick_1x2": "H",
+      "p_over25": 0.5958,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Augsburg",
+      "away_team": "SC Paderborn",
+      "home_crest": "https://crests.football-data.org/16.png",
+      "away_crest": "https://crests.football-data.org/29.png",
+      "p_home": 0.4851,
+      "p_draw": 0.2336,
+      "p_away": 0.2813,
+      "pick_1x2": "H",
+      "p_over25": 0.596,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Leeds United",
+      "away_team": "Fulham",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/63.png",
+      "p_home": 0.4822,
+      "p_draw": 0.3132,
+      "p_away": 0.2046,
+      "pick_1x2": "H",
+      "p_over25": 0.3539,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-19T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Man City",
+      "away_team": "Hull City",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/322.png",
+      "p_home": 0.5049,
+      "p_draw": 0.2852,
+      "p_away": 0.2099,
+      "pick_1x2": "H",
+      "p_over25": 0.4455,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Bournemouth",
+      "away_team": "Coventry City",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/1076.png",
+      "p_home": 0.6848,
+      "p_draw": 0.1921,
+      "p_away": 0.123,
+      "pick_1x2": "H",
+      "p_over25": 0.6561,
+      "pred_home_goals": 2,
       "pred_away_goals": 0
     }
   ],
@@ -9740,8 +9830,8 @@
     }
   ],
   "counts": {
-    "predictions": 708,
+    "predictions": 715,
     "evaluated": 653,
-    "pending": 55
+    "pending": 62
   }
 }
