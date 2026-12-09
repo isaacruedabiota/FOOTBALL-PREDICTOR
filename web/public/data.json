@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:01:10.797090+00:00",
+  "generated_at": "2026-12-09T18:01:10.620638+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8905,6 +8905,51 @@
       "p_over25": 0.3709,
       "pred_home_goals": 0,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T17:30:00Z",
+      "competition": "PL",
+      "home_team": "Liverpool",
+      "away_team": "Tottenham",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/73.png",
+      "p_home": 0.5195,
+      "p_draw": 0.2802,
+      "p_away": 0.2003,
+      "pick_1x2": "H",
+      "p_over25": 0.4526,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Osasuna",
+      "away_team": "Villarreal",
+      "home_crest": "https://crests.football-data.org/79.png",
+      "away_crest": "https://crests.football-data.org/94.png",
+      "p_home": 0.2387,
+      "p_draw": 0.2622,
+      "p_away": 0.4991,
+      "pick_1x2": "A",
+      "p_over25": 0.5125,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T17:30:00Z",
+      "competition": "BL1",
+      "home_team": "RB Leipzig",
+      "away_team": "Dortmund",
+      "home_crest": "https://crests.football-data.org/721.png",
+      "away_crest": "https://crests.football-data.org/4.png",
+      "p_home": 0.397,
+      "p_draw": 0.2504,
+      "p_away": 0.3526,
+      "pick_1x2": "H",
+      "p_over25": 0.5483,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9860,8 +9905,8 @@
     }
   ],
   "counts": {
-    "predictions": 717,
+    "predictions": 720,
     "evaluated": 653,
-    "pending": 64
+    "pending": 67
   }
 }
