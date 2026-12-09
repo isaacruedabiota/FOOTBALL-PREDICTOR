@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:01:12.868861+00:00",
+  "generated_at": "2026-12-09T16:01:08.585390+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8875,6 +8875,21 @@
       "p_over25": 0.6561,
       "pred_home_goals": 2,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-19T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Valencia",
+      "away_team": "Espanyol",
+      "home_crest": "https://crests.football-data.org/95.png",
+      "away_crest": "https://crests.football-data.org/80.png",
+      "p_home": 0.3941,
+      "p_draw": 0.331,
+      "p_away": 0.2748,
+      "pick_1x2": "H",
+      "p_over25": 0.3083,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9830,8 +9845,8 @@
     }
   ],
   "counts": {
-    "predictions": 715,
+    "predictions": 716,
     "evaluated": 653,
-    "pending": 62
+    "pending": 63
   }
 }
