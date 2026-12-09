@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:01:11.346869+00:00",
+  "generated_at": "2026-12-09T20:01:11.370849+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8950,6 +8950,36 @@
       "p_over25": 0.5483,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Roma",
+      "away_team": "Juventus",
+      "home_crest": "https://crests.football-data.org/100.png",
+      "away_crest": "https://crests.football-data.org/109.png",
+      "p_home": 0.585,
+      "p_draw": 0.2064,
+      "p_away": 0.2086,
+      "pick_1x2": "H",
+      "p_over25": 0.5467,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-19T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Barça",
+      "away_team": "Real Sociedad",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/92.png",
+      "p_home": 0.9203,
+      "p_draw": 0.0512,
+      "p_away": 0.0284,
+      "pick_1x2": "H",
+      "p_over25": 0.9366,
+      "pred_home_goals": 4,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9905,8 +9935,8 @@
     }
   ],
   "counts": {
-    "predictions": 720,
+    "predictions": 722,
     "evaluated": 653,
-    "pending": 67
+    "pending": 69
   }
 }
