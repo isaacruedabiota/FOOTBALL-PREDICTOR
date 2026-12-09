@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:01:11.370849+00:00",
+  "generated_at": "2026-12-09T21:01:09.369007+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,22 +8,22 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 653,
-      "acc_1x2": 50.8423,
-      "acc_ou": 58.4992,
-      "acc_score": 10.5666,
-      "brier": 0.6015,
-      "logloss": 1.018,
-      "rps": 0.211
+      "n": 654,
+      "acc_1x2": 50.7645,
+      "acc_ou": 58.4098,
+      "acc_score": 10.5505,
+      "brier": 0.6019,
+      "logloss": 1.0186,
+      "rps": 0.2113
     },
     "elo-v1": {
-      "n": 654,
-      "acc_1x2": 51.8349,
-      "acc_ou": 52.9052,
-      "acc_score": 9.633,
-      "brier": 0.5942,
-      "logloss": 0.9998,
-      "rps": 0.2083
+      "n": 655,
+      "acc_1x2": 51.7557,
+      "acc_ou": 52.9771,
+      "acc_score": 9.6183,
+      "brier": 0.5947,
+      "logloss": 1.0003,
+      "rps": 0.2086
     }
   },
   "by_competition": {
@@ -46,11 +46,11 @@
       },
       {
         "competition": "PD",
-        "n": 148,
-        "acc_1x2": 52.7027,
-        "acc_ou": 64.1892,
-        "acc_score": 10.8108,
-        "rps": 0.1974
+        "n": 149,
+        "acc_1x2": 52.349,
+        "acc_ou": 63.7584,
+        "acc_score": 10.7383,
+        "rps": 0.1987
       },
       {
         "competition": "PL",
@@ -88,11 +88,11 @@
       },
       {
         "competition": "PD",
-        "n": 149,
-        "acc_1x2": 51.6779,
-        "acc_ou": 55.7047,
-        "acc_score": 12.7517,
-        "rps": 0.2033
+        "n": 150,
+        "acc_1x2": 51.3333,
+        "acc_ou": 56.0,
+        "acc_score": 12.6667,
+        "rps": 0.2048
       },
       {
         "competition": "PL",
@@ -4031,6 +4031,12 @@
         "n": 653,
         "acc_1x2": 50.8423,
         "rps": 0.211
+      },
+      {
+        "date": "2026-12-09",
+        "n": 654,
+        "acc_1x2": 50.7645,
+        "rps": 0.2113
       }
     ],
     "elo-v1": [
@@ -7957,6 +7963,12 @@
         "n": 654,
         "acc_1x2": 51.8349,
         "rps": 0.2083
+      },
+      {
+        "date": "2026-12-09",
+        "n": 655,
+        "acc_1x2": 51.7557,
+        "rps": 0.2086
       }
     ]
   },
@@ -8984,6 +8996,25 @@
   ],
   "recent": [
     {
+      "utc_date": "2026-12-09T19:00:00Z",
+      "competition": "PD",
+      "home_team": "Rayo Vallecano",
+      "away_team": "Athletic",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/77.png",
+      "p_home": 0.4661,
+      "p_draw": 0.2802,
+      "p_away": 0.2536,
+      "pick_1x2": "H",
+      "actual_1x2": "A",
+      "correct_1x2": 0,
+      "correct_ou": 0,
+      "correct_score": 0,
+      "home_goals": 0,
+      "away_goals": 5,
+      "rps_1x2": 0.3872
+    },
+    {
       "utc_date": "2026-12-07T20:00:00Z",
       "competition": "PD",
       "home_team": "Sevilla FC",
@@ -9913,30 +9944,11 @@
       "home_goals": 1,
       "away_goals": 1,
       "rps_1x2": 0.1123
-    },
-    {
-      "utc_date": "2026-12-02T20:30:00Z",
-      "competition": "PD",
-      "home_team": "Barça",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/81.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.6902,
-      "p_draw": 0.1734,
-      "p_away": 0.1364,
-      "pick_1x2": "H",
-      "actual_1x2": "H",
-      "correct_1x2": 1,
-      "correct_ou": 1,
-      "correct_score": 1,
-      "home_goals": 2,
-      "away_goals": 1,
-      "rps_1x2": 0.0573
     }
   ],
   "counts": {
     "predictions": 722,
-    "evaluated": 653,
-    "pending": 69
+    "evaluated": 654,
+    "pending": 68
   }
 }
