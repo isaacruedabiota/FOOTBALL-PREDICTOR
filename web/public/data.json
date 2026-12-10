@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:01:11.042132+00:00",
+  "generated_at": "2026-12-10T19:01:09.429990+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9217,6 +9217,21 @@
       "p_over25": 0.5354,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T18:30:00Z",
+      "competition": "BL1",
+      "home_team": "Schalke",
+      "away_team": "M'gladbach",
+      "home_crest": "https://crests.football-data.org/6.png",
+      "away_crest": "https://crests.football-data.org/18.png",
+      "p_home": 0.2259,
+      "p_draw": 0.3141,
+      "p_away": 0.4599,
+      "pick_1x2": "A",
+      "p_over25": 0.283,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10172,8 +10187,8 @@
     }
   ],
   "counts": {
-    "predictions": 736,
+    "predictions": 737,
     "evaluated": 654,
-    "pending": 82
+    "pending": 83
   }
 }
