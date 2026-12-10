@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:01:08.337688+00:00",
+  "generated_at": "2026-12-10T15:01:08.801582+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9097,6 +9097,21 @@
       "p_over25": 0.4778,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Freiburg",
+      "away_team": "Stuttgart",
+      "home_crest": "https://crests.football-data.org/17.png",
+      "away_crest": "https://crests.football-data.org/10.png",
+      "p_home": 0.5074,
+      "p_draw": 0.2245,
+      "p_away": 0.268,
+      "pick_1x2": "H",
+      "p_over25": 0.6289,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10052,8 +10067,8 @@
     }
   ],
   "counts": {
-    "predictions": 729,
+    "predictions": 730,
     "evaluated": 654,
-    "pending": 75
+    "pending": 76
   }
 }
