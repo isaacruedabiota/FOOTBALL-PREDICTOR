@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:01:09.770264+00:00",
+  "generated_at": "2026-12-10T14:01:08.337688+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9022,6 +9022,81 @@
       "p_over25": 0.5505,
       "pred_home_goals": 2,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Torino",
+      "away_team": "Cagliari",
+      "home_crest": "https://crests.football-data.org/586.png",
+      "away_crest": "https://crests.football-data.org/104.png",
+      "p_home": 0.4652,
+      "p_draw": 0.25,
+      "p_away": 0.2849,
+      "pick_1x2": "H",
+      "p_over25": 0.4269,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Venezia FC",
+      "away_team": "Monza",
+      "home_crest": "https://crests.football-data.org/454.png",
+      "away_crest": "https://crests.football-data.org/5911.png",
+      "p_home": 0.2434,
+      "p_draw": 0.2141,
+      "p_away": 0.5425,
+      "pick_1x2": "A",
+      "p_over25": 0.552,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Brighton Hove",
+      "away_team": "Ipswich Town",
+      "home_crest": "https://crests.football-data.org/397.png",
+      "away_crest": "https://crests.football-data.org/349.png",
+      "p_home": 0.747,
+      "p_draw": 0.1711,
+      "p_away": 0.0819,
+      "pick_1x2": "H",
+      "p_over25": 0.627,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Nottingham",
+      "away_team": "Everton",
+      "home_crest": "https://crests.football-data.org/351.png",
+      "away_crest": "https://crests.football-data.org/62.png",
+      "p_home": 0.4368,
+      "p_draw": 0.3122,
+      "p_away": 0.251,
+      "pick_1x2": "H",
+      "p_over25": 0.3886,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Sunderland",
+      "away_team": "Crystal Palace",
+      "home_crest": "https://crests.football-data.org/71.png",
+      "away_crest": "https://crests.football-data.org/354.png",
+      "p_home": 0.4657,
+      "p_draw": 0.2851,
+      "p_away": 0.2492,
+      "pick_1x2": "H",
+      "p_over25": 0.4778,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -9977,8 +10052,8 @@
     }
   ],
   "counts": {
-    "predictions": 724,
+    "predictions": 729,
     "evaluated": 654,
-    "pending": 70
+    "pending": 75
   }
 }
