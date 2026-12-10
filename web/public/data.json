@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:01:10.436273+00:00",
+  "generated_at": "2026-12-10T13:01:09.770264+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9007,6 +9007,21 @@
       "p_over25": 0.46,
       "pred_home_goals": 0,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Rayo Vallecano",
+      "away_team": "Málaga",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/84.png",
+      "p_home": 0.6581,
+      "p_draw": 0.2116,
+      "p_away": 0.1303,
+      "pick_1x2": "H",
+      "p_over25": 0.5505,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9962,8 +9977,8 @@
     }
   ],
   "counts": {
-    "predictions": 723,
+    "predictions": 724,
     "evaluated": 654,
-    "pending": 69
+    "pending": 70
   }
 }
