@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:01:08.801582+00:00",
+  "generated_at": "2026-12-10T16:01:08.818817+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9112,6 +9112,21 @@
       "p_over25": 0.6289,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Celta",
+      "away_team": "Atleti",
+      "home_crest": "https://crests.football-data.org/558.png",
+      "away_crest": "https://crests.football-data.org/78.png",
+      "p_home": 0.2565,
+      "p_draw": 0.2753,
+      "p_away": 0.4682,
+      "pick_1x2": "A",
+      "p_over25": 0.4735,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10067,8 +10082,8 @@
     }
   ],
   "counts": {
-    "predictions": 730,
+    "predictions": 731,
     "evaluated": 654,
-    "pending": 76
+    "pending": 77
   }
 }
