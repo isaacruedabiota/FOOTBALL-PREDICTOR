@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:01:10.658925+00:00",
+  "generated_at": "2026-12-10T02:01:09.450372+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7974,21 +7974,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-09T19:00:00Z",
-      "competition": "PD",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Athletic",
-      "home_crest": "https://crests.football-data.org/87.png",
-      "away_crest": "https://crests.football-data.org/77.png",
-      "p_home": 0.4661,
-      "p_draw": 0.2802,
-      "p_away": 0.2536,
-      "pick_1x2": "H",
-      "p_over25": 0.4316,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-11T19:30:00Z",
       "competition": "BL1",
       "home_team": "HSV",
@@ -9026,7 +9011,7 @@
       "correct_ou": 0,
       "correct_score": 0,
       "home_goals": 0,
-      "away_goals": 0,
+      "away_goals": 5,
       "rps_1x2": 0.3872
     },
     {
