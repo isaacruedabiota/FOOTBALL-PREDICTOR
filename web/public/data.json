@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:01:08.818817+00:00",
+  "generated_at": "2026-12-10T17:01:10.047217+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7974,6 +7974,21 @@
   },
   "upcoming": [
     {
+      "utc_date": "2026-12-09T19:00:00Z",
+      "competition": "PD",
+      "home_team": "Rayo Vallecano",
+      "away_team": "Athletic",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/77.png",
+      "p_home": 0.4661,
+      "p_draw": 0.2802,
+      "p_away": 0.2536,
+      "pick_1x2": "H",
+      "p_over25": 0.4316,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
       "utc_date": "2026-12-11T19:30:00Z",
       "competition": "BL1",
       "home_team": "HSV",
@@ -9127,6 +9142,51 @@
       "p_over25": 0.4735,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T16:30:00Z",
+      "competition": "PL",
+      "home_team": "Arsenal",
+      "away_team": "Man United",
+      "home_crest": "https://crests.football-data.org/57.png",
+      "away_crest": "https://crests.football-data.org/66.png",
+      "p_home": 0.7277,
+      "p_draw": 0.1831,
+      "p_away": 0.0891,
+      "pick_1x2": "H",
+      "p_over25": 0.6009,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T16:30:00Z",
+      "competition": "BL1",
+      "home_team": "Union Berlin",
+      "away_team": "Hoffenheim",
+      "home_crest": "https://crests.football-data.org/28.png",
+      "away_crest": "https://crests.football-data.org/2.png",
+      "p_home": 0.3162,
+      "p_draw": 0.2403,
+      "p_away": 0.4435,
+      "pick_1x2": "A",
+      "p_over25": 0.5847,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-20T17:00:00Z",
+      "competition": "SA",
+      "home_team": "Genoa",
+      "away_team": "Udinese",
+      "home_crest": "https://crests.football-data.org/107.png",
+      "away_crest": "https://crests.football-data.org/115.png",
+      "p_home": 0.4741,
+      "p_draw": 0.2447,
+      "p_away": 0.2811,
+      "pick_1x2": "H",
+      "p_over25": 0.4453,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -9146,7 +9206,7 @@
       "correct_ou": 0,
       "correct_score": 0,
       "home_goals": 0,
-      "away_goals": 5,
+      "away_goals": 0,
       "rps_1x2": 0.3872
     },
     {
@@ -10082,8 +10142,8 @@
     }
   ],
   "counts": {
-    "predictions": 731,
+    "predictions": 734,
     "evaluated": 654,
-    "pending": 77
+    "pending": 80
   }
 }
