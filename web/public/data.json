@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:01:10.712953+00:00",
+  "generated_at": "2026-12-11T21:01:09.244507+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -7973,21 +7973,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-11T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Elche",
-      "away_team": "Sevilla FC",
-      "home_crest": "https://crests.football-data.org/285.png",
-      "away_crest": "https://crests.football-data.org/559.png",
-      "p_home": 0.4166,
-      "p_draw": 0.259,
-      "p_away": 0.3244,
-      "pick_1x2": "H",
-      "p_over25": 0.5714,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
     {
       "utc_date": "2026-12-12T13:00:00Z",
       "competition": "PD",
