@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:01:08.873290+00:00",
+  "generated_at": "2026-12-12T01:01:08.691042+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8022,17 +8022,17 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-11T19:45:00Z",
-      "competition": "FL1",
-      "home_team": "Auxerre",
-      "away_team": "Toulouse",
-      "home_crest": "https://crests.football-data.org/519.png",
-      "away_crest": "https://crests.football-data.org/511.png",
-      "p_home": 0.2788,
-      "p_draw": 0.2696,
-      "p_away": 0.4516,
-      "pick_1x2": "A",
-      "p_over25": 0.488,
+      "utc_date": "2026-12-11T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Elche",
+      "away_team": "Sevilla FC",
+      "home_crest": "https://crests.football-data.org/285.png",
+      "away_crest": "https://crests.football-data.org/559.png",
+      "p_home": 0.4166,
+      "p_draw": 0.259,
+      "p_away": 0.3244,
+      "pick_1x2": "H",
+      "p_over25": 0.5714,
       "pred_home_goals": 1,
       "pred_away_goals": 1
     },
@@ -9298,8 +9298,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 0,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1394
     },
     {
@@ -9336,8 +9336,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 1,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 1,
       "rps_1x2": 0.1408
     },
     {
