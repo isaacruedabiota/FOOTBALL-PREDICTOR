@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:01:13.224111+00:00",
+  "generated_at": "2026-12-12T00:01:08.873290+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8022,34 +8022,19 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-11T19:30:00Z",
-      "competition": "BL1",
-      "home_team": "HSV",
-      "away_team": "Schalke",
-      "home_crest": "https://crests.football-data.org/7.png",
-      "away_crest": "https://crests.football-data.org/6.png",
-      "p_home": 0.5796,
-      "p_draw": 0.2899,
-      "p_away": 0.1305,
-      "pick_1x2": "H",
-      "p_over25": 0.2753,
-      "pred_home_goals": 1,
-      "pred_away_goals": 0
-    },
-    {
       "utc_date": "2026-12-11T19:45:00Z",
-      "competition": "SA",
-      "home_team": "Udinese",
-      "away_team": "Frosinone",
-      "home_crest": "https://crests.football-data.org/115.png",
-      "away_crest": "https://crests.football-data.org/470.png",
-      "p_home": 0.2634,
-      "p_draw": 0.1904,
-      "p_away": 0.5463,
+      "competition": "FL1",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "home_crest": "https://crests.football-data.org/519.png",
+      "away_crest": "https://crests.football-data.org/511.png",
+      "p_home": 0.2788,
+      "p_draw": 0.2696,
+      "p_away": 0.4516,
       "pick_1x2": "A",
-      "p_over25": 0.7513,
+      "p_over25": 0.488,
       "pred_home_goals": 1,
-      "pred_away_goals": 2
+      "pred_away_goals": 1
     },
     {
       "utc_date": "2026-12-12T13:00:00Z",
@@ -9332,8 +9317,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 3,
       "rps_1x2": 0.1376
     },
     {
@@ -9351,8 +9336,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 1,
-      "home_goals": 1,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1408
     },
     {
@@ -9370,8 +9355,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 3,
       "rps_1x2": 0.546
     },
     {
