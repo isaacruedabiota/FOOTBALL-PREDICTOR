@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:01:08.410428+00:00",
+  "generated_at": "2026-12-13T21:01:08.949285+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,33 +8,33 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 691,
-      "acc_1x2": 50.3618,
-      "acc_ou": 58.6107,
-      "acc_score": 10.4197,
-      "brier": 0.6054,
-      "logloss": 1.0229,
-      "rps": 0.2117
+      "n": 694,
+      "acc_1x2": 50.4323,
+      "acc_ou": 58.7896,
+      "acc_score": 10.3746,
+      "brier": 0.6061,
+      "logloss": 1.0238,
+      "rps": 0.2124
     },
     "elo-v1": {
-      "n": 692,
-      "acc_1x2": 51.1561,
-      "acc_ou": 53.0347,
-      "acc_score": 9.6821,
-      "brier": 0.5987,
-      "logloss": 1.0067,
-      "rps": 0.2089
+      "n": 695,
+      "acc_1x2": 51.223,
+      "acc_ou": 53.2374,
+      "acc_score": 9.6403,
+      "brier": 0.5989,
+      "logloss": 1.0068,
+      "rps": 0.2093
     }
   },
   "by_competition": {
     "dc-v1": [
       {
         "competition": "BL1",
-        "n": 114,
-        "acc_1x2": 50.0,
-        "acc_ou": 67.5439,
-        "acc_score": 7.8947,
-        "rps": 0.2283
+        "n": 117,
+        "acc_1x2": 50.4274,
+        "acc_ou": 68.3761,
+        "acc_score": 7.6923,
+        "rps": 0.2317
       },
       {
         "competition": "FL1",
@@ -72,11 +72,11 @@
     "elo-v1": [
       {
         "competition": "BL1",
-        "n": 114,
-        "acc_1x2": 50.0,
-        "acc_ou": 70.1754,
-        "acc_score": 4.386,
-        "rps": 0.2087
+        "n": 117,
+        "acc_1x2": 50.4274,
+        "acc_ou": 70.9402,
+        "acc_score": 4.2735,
+        "rps": 0.211
       },
       {
         "competition": "FL1",
@@ -4233,32 +4233,50 @@
       {
         "date": "2026-12-13",
         "n": 687,
-        "acc_1x2": 50.2183,
-        "rps": 0.2117
+        "acc_1x2": 50.3639,
+        "rps": 0.2119
       },
       {
         "date": "2026-12-13",
         "n": 688,
         "acc_1x2": 50.2907,
-        "rps": 0.2117
+        "rps": 0.2118
       },
       {
         "date": "2026-12-13",
         "n": 689,
         "acc_1x2": 50.3628,
-        "rps": 0.2117
+        "rps": 0.2118
       },
       {
         "date": "2026-12-13",
         "n": 690,
-        "acc_1x2": 50.2899,
-        "rps": 0.2119
+        "acc_1x2": 50.4348,
+        "rps": 0.2117
       },
       {
         "date": "2026-12-13",
         "n": 691,
         "acc_1x2": 50.3618,
-        "rps": 0.2117
+        "rps": 0.2123
+      },
+      {
+        "date": "2026-12-13",
+        "n": 692,
+        "acc_1x2": 50.289,
+        "rps": 0.2125
+      },
+      {
+        "date": "2026-12-13",
+        "n": 693,
+        "acc_1x2": 50.3608,
+        "rps": 0.2124
+      },
+      {
+        "date": "2026-12-13",
+        "n": 694,
+        "acc_1x2": 50.4323,
+        "rps": 0.2124
       }
     ],
     "elo-v1": [
@@ -8387,14 +8405,14 @@
       {
         "date": "2026-12-13",
         "n": 688,
-        "acc_1x2": 50.8721,
-        "rps": 0.209
+        "acc_1x2": 51.0174,
+        "rps": 0.2091
       },
       {
         "date": "2026-12-13",
         "n": 689,
         "acc_1x2": 50.9434,
-        "rps": 0.2089
+        "rps": 0.209
       },
       {
         "date": "2026-12-13",
@@ -8406,77 +8424,35 @@
         "date": "2026-12-13",
         "n": 691,
         "acc_1x2": 51.0854,
-        "rps": 0.209
+        "rps": 0.2091
       },
       {
         "date": "2026-12-13",
         "n": 692,
-        "acc_1x2": 51.1561,
-        "rps": 0.2089
+        "acc_1x2": 51.0116,
+        "rps": 0.2094
+      },
+      {
+        "date": "2026-12-13",
+        "n": 693,
+        "acc_1x2": 51.0823,
+        "rps": 0.2094
+      },
+      {
+        "date": "2026-12-13",
+        "n": 694,
+        "acc_1x2": 51.1527,
+        "rps": 0.2093
+      },
+      {
+        "date": "2026-12-13",
+        "n": 695,
+        "acc_1x2": 51.223,
+        "rps": 0.2093
       }
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-13T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "Mainz",
-      "away_team": "Freiburg",
-      "home_crest": "https://crests.football-data.org/15.png",
-      "away_crest": "https://crests.football-data.org/17.png",
-      "p_home": 0.3573,
-      "p_draw": 0.2423,
-      "p_away": 0.4004,
-      "pick_1x2": "A",
-      "p_over25": 0.6066,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-13T16:30:00Z",
-      "competition": "BL1",
-      "home_team": "Hoffenheim",
-      "away_team": "Bayern",
-      "home_crest": "https://crests.football-data.org/2.png",
-      "away_crest": "https://crests.football-data.org/5.png",
-      "p_home": 0.1366,
-      "p_draw": 0.1534,
-      "p_away": 0.7101,
-      "pick_1x2": "A",
-      "p_over25": 0.79,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
-    {
-      "utc_date": "2026-12-13T18:30:00Z",
-      "competition": "BL1",
-      "home_team": "Bremen",
-      "away_team": "Leverkusen",
-      "home_crest": "https://crests.football-data.org/12.png",
-      "away_crest": "https://crests.football-data.org/3.png",
-      "p_home": 0.3433,
-      "p_draw": 0.2252,
-      "p_away": 0.4315,
-      "pick_1x2": "A",
-      "p_over25": 0.6853,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-13T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Real Madrid",
-      "away_team": "Osasuna",
-      "home_crest": "https://crests.football-data.org/86.png",
-      "away_crest": "https://crests.football-data.org/79.png",
-      "p_home": 0.8308,
-      "p_draw": 0.1221,
-      "p_away": 0.047,
-      "pick_1x2": "H",
-      "p_over25": 0.6618,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
     {
       "utc_date": "2026-12-14T17:30:00Z",
       "competition": "SA",
@@ -9125,6 +9101,25 @@
   ],
   "recent": [
     {
+      "utc_date": "2026-12-13T18:30:00Z",
+      "competition": "BL1",
+      "home_team": "Bremen",
+      "away_team": "Leverkusen",
+      "home_crest": "https://crests.football-data.org/12.png",
+      "away_crest": "https://crests.football-data.org/3.png",
+      "p_home": 0.3433,
+      "p_draw": 0.2252,
+      "p_away": 0.4315,
+      "pick_1x2": "A",
+      "actual_1x2": "A",
+      "correct_1x2": 1,
+      "correct_ou": 1,
+      "correct_score": 0,
+      "home_goals": 0,
+      "away_goals": 3,
+      "rps_1x2": 0.2205
+    },
+    {
       "utc_date": "2026-12-13T17:30:00Z",
       "competition": "PD",
       "home_team": "Real Sociedad",
@@ -9182,6 +9177,25 @@
       "rps_1x2": 0.1796
     },
     {
+      "utc_date": "2026-12-13T16:30:00Z",
+      "competition": "BL1",
+      "home_team": "Hoffenheim",
+      "away_team": "Bayern",
+      "home_crest": "https://crests.football-data.org/2.png",
+      "away_crest": "https://crests.football-data.org/5.png",
+      "p_home": 0.1366,
+      "p_draw": 0.1534,
+      "p_away": 0.7101,
+      "pick_1x2": "A",
+      "actual_1x2": "H",
+      "correct_1x2": 0,
+      "correct_ou": 1,
+      "correct_score": 0,
+      "home_goals": 3,
+      "away_goals": 1,
+      "rps_1x2": 0.6248
+    },
+    {
       "utc_date": "2026-12-13T16:15:00Z",
       "competition": "FL1",
       "home_team": "Stade Rennais",
@@ -9218,6 +9232,25 @@
       "home_goals": 1,
       "away_goals": 1,
       "rps_1x2": 0.1306
+    },
+    {
+      "utc_date": "2026-12-13T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Mainz",
+      "away_team": "Freiburg",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/17.png",
+      "p_home": 0.3573,
+      "p_draw": 0.2423,
+      "p_away": 0.4004,
+      "pick_1x2": "A",
+      "actual_1x2": "A",
+      "correct_1x2": 1,
+      "correct_ou": 1,
+      "correct_score": 0,
+      "home_goals": 1,
+      "away_goals": 4,
+      "rps_1x2": 0.2436
     },
     {
       "utc_date": "2026-12-13T14:00:00Z",
@@ -10016,68 +10049,11 @@
       "home_goals": 1,
       "away_goals": 1,
       "rps_1x2": 0.1604
-    },
-    {
-      "utc_date": "2026-12-06T16:30:00Z",
-      "competition": "BL1",
-      "home_team": "Elversberg",
-      "away_team": "Stuttgart",
-      "home_crest": "https://crests.football-data.org/719.png",
-      "away_crest": "https://crests.football-data.org/10.png",
-      "p_home": 0.4071,
-      "p_draw": 0.2078,
-      "p_away": 0.3852,
-      "pick_1x2": "H",
-      "actual_1x2": "H",
-      "correct_1x2": 1,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 5,
-      "away_goals": 2,
-      "rps_1x2": 0.25
-    },
-    {
-      "utc_date": "2026-12-06T16:15:00Z",
-      "competition": "FL1",
-      "home_team": "Stade Rennais",
-      "away_team": "Brest",
-      "home_crest": "https://crests.football-data.org/529.png",
-      "away_crest": "https://crests.football-data.org/512.png",
-      "p_home": 0.4831,
-      "p_draw": 0.2235,
-      "p_away": 0.2934,
-      "pick_1x2": "H",
-      "actual_1x2": "H",
-      "correct_1x2": 1,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 4,
-      "away_goals": 3,
-      "rps_1x2": 0.1766
-    },
-    {
-      "utc_date": "2026-12-06T15:15:00Z",
-      "competition": "PD",
-      "home_team": "Athletic",
-      "away_team": "Real Madrid",
-      "home_crest": "https://crests.football-data.org/77.png",
-      "away_crest": "https://crests.football-data.org/86.png",
-      "p_home": 0.1638,
-      "p_draw": 0.2421,
-      "p_away": 0.5941,
-      "pick_1x2": "A",
-      "actual_1x2": "D",
-      "correct_1x2": 0,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 1,
-      "rps_1x2": 0.1899
     }
   ],
   "counts": {
     "predictions": 741,
-    "evaluated": 691,
-    "pending": 50
+    "evaluated": 694,
+    "pending": 47
   }
 }
