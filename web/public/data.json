@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:01:10.528617+00:00",
+  "generated_at": "2026-12-13T07:01:10.001480+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8274,6 +8274,96 @@
   },
   "upcoming": [
     {
+      "utc_date": "2026-12-11T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "home_crest": "https://crests.football-data.org/519.png",
+      "away_crest": "https://crests.football-data.org/511.png",
+      "p_home": 0.2788,
+      "p_draw": 0.2696,
+      "p_away": 0.4516,
+      "pick_1x2": "A",
+      "p_over25": 0.488,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T16:15:00Z",
+      "competition": "FL1",
+      "home_team": "PSG",
+      "away_team": "Paris FC",
+      "home_crest": "https://crests.football-data.org/524.png",
+      "away_crest": "https://crests.football-data.org/1045.png",
+      "p_home": 0.6081,
+      "p_draw": 0.228,
+      "p_away": 0.1639,
+      "pick_1x2": "H",
+      "p_over25": 0.5299,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-12T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Nice",
+      "away_team": "RC Lens",
+      "home_crest": "https://crests.football-data.org/522.png",
+      "away_crest": "https://crests.football-data.org/546.png",
+      "p_home": 0.2911,
+      "p_draw": 0.2312,
+      "p_away": 0.4776,
+      "pick_1x2": "A",
+      "p_over25": 0.6568,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-12T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Angers SCO",
+      "away_team": "Strasbourg",
+      "home_crest": "https://crests.football-data.org/532.png",
+      "away_crest": "https://crests.football-data.org/576.png",
+      "p_home": 0.1829,
+      "p_draw": 0.2104,
+      "p_away": 0.6067,
+      "pick_1x2": "A",
+      "p_over25": 0.635,
+      "pred_home_goals": 1,
+      "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2026-12-12T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Brest",
+      "away_team": "Troyes",
+      "home_crest": "https://crests.football-data.org/512.png",
+      "away_crest": "https://crests.football-data.org/531.png",
+      "p_home": 0.645,
+      "p_draw": 0.2194,
+      "p_away": 0.1356,
+      "pick_1x2": "H",
+      "p_over25": 0.5112,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-12T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "Le Havre",
+      "away_team": "Le Mans",
+      "home_crest": "https://crests.football-data.org/533.png",
+      "away_crest": "https://crests.football-data.org/535.png",
+      "p_home": 0.2687,
+      "p_draw": 0.2442,
+      "p_away": 0.4871,
+      "pick_1x2": "A",
+      "p_over25": 0.5852,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
       "utc_date": "2026-12-13T11:30:00Z",
       "competition": "SA",
       "home_team": "Lazio",
@@ -9258,8 +9348,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 2,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1788
     },
     {
@@ -9277,8 +9367,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.5179
     },
     {
@@ -9296,8 +9386,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 0,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.5816
     },
     {
@@ -9315,8 +9405,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.386
     },
     {
@@ -9410,8 +9500,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 1,
-      "home_goals": 2,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.0902
     },
     {
@@ -9657,8 +9747,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 1,
-      "home_goals": 1,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1408
     },
     {
