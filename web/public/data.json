@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:01:09.632794+00:00",
+  "generated_at": "2026-12-13T09:01:08.947527+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8274,81 +8274,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-11T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Elche",
-      "away_team": "Sevilla FC",
-      "home_crest": "https://crests.football-data.org/285.png",
-      "away_crest": "https://crests.football-data.org/559.png",
-      "p_home": 0.4166,
-      "p_draw": 0.259,
-      "p_away": 0.3244,
-      "pick_1x2": "H",
-      "p_over25": 0.5714,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-12T13:00:00Z",
-      "competition": "PD",
-      "home_team": "Levante",
-      "away_team": "Alavés",
-      "home_crest": "https://crests.football-data.org/88.png",
-      "away_crest": "https://crests.football-data.org/263.png",
-      "p_home": 0.368,
-      "p_draw": 0.2701,
-      "p_away": 0.3619,
-      "pick_1x2": "H",
-      "p_over25": 0.5307,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-12T15:15:00Z",
-      "competition": "PD",
-      "home_team": "Villarreal",
-      "away_team": "Rayo Vallecano",
-      "home_crest": "https://crests.football-data.org/94.png",
-      "away_crest": "https://crests.football-data.org/87.png",
-      "p_home": 0.5752,
-      "p_draw": 0.2434,
-      "p_away": 0.1814,
-      "pick_1x2": "H",
-      "p_over25": 0.5176,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-12T17:30:00Z",
-      "competition": "PD",
-      "home_team": "Málaga",
-      "away_team": "Barça",
-      "home_crest": "https://crests.football-data.org/84.png",
-      "away_crest": "https://crests.football-data.org/81.png",
-      "p_home": 0.0247,
-      "p_draw": 0.0589,
-      "p_away": 0.9164,
-      "pick_1x2": "A",
-      "p_over25": 0.8682,
-      "pred_home_goals": 0,
-      "pred_away_goals": 4
-    },
-    {
-      "utc_date": "2026-12-12T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Real Betis",
-      "away_team": "Santander",
-      "home_crest": "https://crests.football-data.org/90.png",
-      "away_crest": "https://crests.football-data.org/5335.png",
-      "p_home": 0.6867,
-      "p_draw": 0.1676,
-      "p_away": 0.1457,
-      "pick_1x2": "H",
-      "p_over25": 0.7749,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-13T11:30:00Z",
       "competition": "SA",
       "home_team": "Lazio",
@@ -9295,8 +9220,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 1,
       "rps_1x2": 0.2464
     },
     {
@@ -9409,8 +9334,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 0,
+      "away_goals": 6,
       "rps_1x2": 0.0038
     },
     {
@@ -9504,8 +9429,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 0,
       "rps_1x2": 0.1067
     },
     {
@@ -9675,8 +9600,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 3,
+      "away_goals": 3,
       "rps_1x2": 0.1332
     },
     {
@@ -9694,8 +9619,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 0,
+      "away_goals": 0,
       "rps_1x2": 0.1394
     },
     {
