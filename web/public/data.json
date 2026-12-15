@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:01:08.889338+00:00",
+  "generated_at": "2026-12-15T15:01:10.022991+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8550,36 +8550,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-14T17:30:00Z",
-      "competition": "SA",
-      "home_team": "Atalanta",
-      "away_team": "Genoa",
-      "home_crest": "https://crests.football-data.org/102.png",
-      "away_crest": "https://crests.football-data.org/107.png",
-      "p_home": 0.5101,
-      "p_draw": 0.2391,
-      "p_away": 0.2508,
-      "pick_1x2": "H",
-      "p_over25": 0.4914,
-      "pred_home_goals": 1,
-      "pred_away_goals": 0
-    },
-    {
-      "utc_date": "2026-12-14T19:45:00Z",
-      "competition": "SA",
-      "home_team": "Juventus",
-      "away_team": "Monza",
-      "home_crest": "https://crests.football-data.org/109.png",
-      "away_crest": "https://crests.football-data.org/5911.png",
-      "p_home": 0.6775,
-      "p_draw": 0.1658,
-      "p_away": 0.1567,
-      "pick_1x2": "H",
-      "p_over25": 0.7128,
-      "pred_home_goals": 2,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-14T20:00:00Z",
       "competition": "PL",
       "home_team": "Hull City",
@@ -9249,8 +9219,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 2,
       "rps_1x2": 0.585
     },
     {
@@ -9268,8 +9238,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 3,
+      "away_goals": 0,
       "rps_1x2": 0.1515
     },
     {
