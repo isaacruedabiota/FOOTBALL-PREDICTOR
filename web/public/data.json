@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:01:09.003416+00:00",
+  "generated_at": "2026-12-16T15:01:11.166821+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9148,6 +9148,66 @@
       "p_over25": 0.4994,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-26T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "home_crest": "https://crests.football-data.org/62.png",
+      "away_crest": "https://crests.football-data.org/71.png",
+      "p_home": 0.4434,
+      "p_draw": 0.3185,
+      "p_away": 0.2381,
+      "pick_1x2": "H",
+      "p_over25": 0.3683,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-26T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Fulham",
+      "away_team": "Brighton Hove",
+      "home_crest": "https://crests.football-data.org/63.png",
+      "away_crest": "https://crests.football-data.org/397.png",
+      "p_home": 0.2091,
+      "p_draw": 0.3223,
+      "p_away": 0.4687,
+      "pick_1x2": "A",
+      "p_over25": 0.3378,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-26T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Tottenham",
+      "away_team": "Bournemouth",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/bournemouth.png",
+      "p_home": 0.3388,
+      "p_draw": 0.3068,
+      "p_away": 0.3544,
+      "pick_1x2": "A",
+      "p_over25": 0.4395,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-26T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Ipswich Town",
+      "away_team": "Brentford",
+      "home_crest": "https://crests.football-data.org/349.png",
+      "away_crest": "https://crests.football-data.org/402.png",
+      "p_home": 0.1247,
+      "p_draw": 0.1945,
+      "p_away": 0.6808,
+      "pick_1x2": "A",
+      "p_over25": 0.6562,
+      "pred_home_goals": 0,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -10103,8 +10163,8 @@
     }
   ],
   "counts": {
-    "predictions": 742,
+    "predictions": 746,
     "evaluated": 702,
-    "pending": 40
+    "pending": 44
   }
 }
