@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:01:08.442875+00:00",
+  "generated_at": "2026-12-17T14:01:09.289144+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9032,6 +9032,21 @@
     {
       "utc_date": "2026-12-20T17:30:00Z",
       "competition": "PD",
+      "home_team": "Getafe",
+      "away_team": "Levante",
+      "home_crest": "https://crests.football-data.org/82.png",
+      "away_crest": "https://crests.football-data.org/88.png",
+      "p_home": 0.2977,
+      "p_draw": 0.3452,
+      "p_away": 0.3571,
+      "pick_1x2": "A",
+      "p_over25": 0.2768,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T17:30:00Z",
+      "competition": "PD",
       "home_team": "Alavés",
       "away_team": "Elche",
       "home_crest": "https://crests.football-data.org/263.png",
@@ -9223,6 +9238,21 @@
       "p_over25": 0.5732,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-27T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Coventry City",
+      "away_team": "Chelsea",
+      "home_crest": "https://crests.football-data.org/1076.png",
+      "away_crest": "https://crests.football-data.org/61.png",
+      "p_home": 0.1773,
+      "p_draw": 0.1875,
+      "p_away": 0.6352,
+      "pick_1x2": "A",
+      "p_over25": 0.7777,
+      "pred_home_goals": 1,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -10178,8 +10208,8 @@
     }
   ],
   "counts": {
-    "predictions": 748,
+    "predictions": 749,
     "evaluated": 702,
-    "pending": 46
+    "pending": 47
   }
 }
