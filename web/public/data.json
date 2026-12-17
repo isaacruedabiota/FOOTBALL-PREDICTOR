@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:01:09.655046+00:00",
+  "generated_at": "2026-12-17T11:01:08.504700+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9027,6 +9027,21 @@
       "pick_1x2": "H",
       "p_over25": 0.4453,
       "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2026-12-20T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Getafe",
+      "away_team": "Levante",
+      "home_crest": "https://crests.football-data.org/82.png",
+      "away_crest": "https://crests.football-data.org/88.png",
+      "p_home": 0.2977,
+      "p_draw": 0.3452,
+      "p_away": 0.3571,
+      "pick_1x2": "A",
+      "p_over25": 0.2768,
+      "pred_home_goals": 0,
       "pred_away_goals": 0
     },
     {
