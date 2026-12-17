@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:01:09.179048+00:00",
+  "generated_at": "2026-12-17T17:01:09.440813+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9253,6 +9253,21 @@
       "p_over25": 0.7777,
       "pred_home_goals": 1,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2026-12-27T16:30:00Z",
+      "competition": "PL",
+      "home_team": "Man United",
+      "away_team": "Nottingham",
+      "home_crest": "https://crests.football-data.org/66.png",
+      "away_crest": "https://crests.football-data.org/351.png",
+      "p_home": 0.4022,
+      "p_draw": 0.2765,
+      "p_away": 0.3213,
+      "pick_1x2": "H",
+      "p_over25": 0.5504,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10208,8 +10223,8 @@
     }
   ],
   "counts": {
-    "predictions": 749,
+    "predictions": 750,
     "evaluated": 702,
-    "pending": 47
+    "pending": 48
   }
 }
