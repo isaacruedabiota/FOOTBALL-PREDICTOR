@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:01:09.765841+00:00",
+  "generated_at": "2026-12-17T19:01:08.447577+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9268,6 +9268,21 @@
       "p_over25": 0.5504,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-27T19:00:00Z",
+      "competition": "PL",
+      "home_team": "Crystal Palace",
+      "away_team": "Arsenal",
+      "home_crest": "https://crests.football-data.org/354.png",
+      "away_crest": "https://crests.football-data.org/57.png",
+      "p_home": 0.098,
+      "p_draw": 0.1965,
+      "p_away": 0.7055,
+      "pick_1x2": "A",
+      "p_over25": 0.5804,
+      "pred_home_goals": 0,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -10223,8 +10238,8 @@
     }
   ],
   "counts": {
-    "predictions": 750,
+    "predictions": 751,
     "evaluated": 702,
-    "pending": 48
+    "pending": 49
   }
 }
