@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:01:09.216578+00:00",
+  "generated_at": "2026-12-19T18:01:10.760629+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,22 +8,22 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 713,
-      "acc_1x2": 50.6311,
-      "acc_ou": 59.1865,
-      "acc_score": 10.2384,
-      "brier": 0.6053,
-      "logloss": 1.0222,
-      "rps": 0.212
+      "n": 715,
+      "acc_1x2": 50.7692,
+      "acc_ou": 59.021,
+      "acc_score": 10.2098,
+      "brier": 0.6047,
+      "logloss": 1.0214,
+      "rps": 0.2118
     },
     "elo-v1": {
-      "n": 714,
-      "acc_1x2": 51.2605,
-      "acc_ou": 53.0812,
-      "acc_score": 9.8039,
-      "brier": 0.5989,
-      "logloss": 1.0068,
-      "rps": 0.2091
+      "n": 716,
+      "acc_1x2": 51.3966,
+      "acc_ou": 53.2123,
+      "acc_score": 9.7765,
+      "brier": 0.5979,
+      "logloss": 1.0054,
+      "rps": 0.2088
     }
   },
   "by_competition": {
@@ -54,11 +54,11 @@
       },
       {
         "competition": "PL",
-        "n": 152,
-        "acc_1x2": 42.7632,
-        "acc_ou": 57.2368,
-        "acc_score": 10.5263,
-        "rps": 0.217
+        "n": 154,
+        "acc_1x2": 43.5065,
+        "acc_ou": 56.4935,
+        "acc_score": 10.3896,
+        "rps": 0.2161
       },
       {
         "competition": "SA",
@@ -96,11 +96,11 @@
       },
       {
         "competition": "PL",
-        "n": 152,
-        "acc_1x2": 43.4211,
-        "acc_ou": 50.0,
-        "acc_score": 12.5,
-        "rps": 0.2193
+        "n": 154,
+        "acc_1x2": 44.1558,
+        "acc_ou": 50.6494,
+        "acc_score": 12.3377,
+        "rps": 0.2178
       },
       {
         "competition": "SA",
@@ -4389,8 +4389,20 @@
       {
         "date": "2026-12-19",
         "n": 713,
-        "acc_1x2": 50.6311,
-        "rps": 0.212
+        "acc_1x2": 50.7714,
+        "rps": 0.2118
+      },
+      {
+        "date": "2026-12-19",
+        "n": 714,
+        "acc_1x2": 50.8403,
+        "rps": 0.2118
+      },
+      {
+        "date": "2026-12-19",
+        "n": 715,
+        "acc_1x2": 50.7692,
+        "rps": 0.2118
       }
     ],
     "elo-v1": [
@@ -8675,41 +8687,113 @@
       {
         "date": "2026-12-19",
         "n": 714,
-        "acc_1x2": 51.2605,
-        "rps": 0.2091
+        "acc_1x2": 51.4006,
+        "rps": 0.209
+      },
+      {
+        "date": "2026-12-19",
+        "n": 715,
+        "acc_1x2": 51.4685,
+        "rps": 0.2088
+      },
+      {
+        "date": "2026-12-19",
+        "n": 716,
+        "acc_1x2": 51.3966,
+        "rps": 0.2088
       }
     ]
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-19T17:00:00Z",
-      "competition": "SA",
-      "home_team": "Milan",
-      "away_team": "Como 1907",
-      "home_crest": "https://crests.football-data.org/98.png",
-      "away_crest": "https://crests.football-data.org/7397.png",
-      "p_home": 0.346,
-      "p_draw": 0.2703,
-      "p_away": 0.3837,
-      "pick_1x2": "A",
-      "p_over25": 0.3709,
-      "pred_home_goals": 0,
+      "utc_date": "2026-12-19T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Sevilla FC",
+      "away_team": "Santander",
+      "home_crest": "https://crests.football-data.org/559.png",
+      "away_crest": "https://crests.football-data.org/5335.png",
+      "p_home": 0.6622,
+      "p_draw": 0.1679,
+      "p_away": 0.1699,
+      "pick_1x2": "H",
+      "p_over25": 0.8165,
+      "pred_home_goals": 2,
       "pred_away_goals": 1
     },
     {
-      "utc_date": "2026-12-19T17:30:00Z",
-      "competition": "PL",
-      "home_team": "Liverpool",
-      "away_team": "Tottenham",
-      "home_crest": "https://crests.football-data.org/64.png",
-      "away_crest": "https://crests.football-data.org/73.png",
-      "p_home": 0.5195,
-      "p_draw": 0.2802,
-      "p_away": 0.2003,
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Elversberg",
+      "away_team": "HSV",
+      "home_crest": "https://crests.football-data.org/719.png",
+      "away_crest": "https://crests.football-data.org/7.png",
+      "p_home": 0.6083,
+      "p_draw": 0.1924,
+      "p_away": 0.1993,
       "pick_1x2": "H",
-      "p_over25": 0.4526,
+      "p_over25": 0.7035,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Leverkusen",
+      "away_team": "Frankfurt",
+      "home_crest": "https://crests.football-data.org/3.png",
+      "away_crest": "https://crests.football-data.org/19.png",
+      "p_home": 0.7015,
+      "p_draw": 0.155,
+      "p_away": 0.1435,
+      "pick_1x2": "H",
+      "p_over25": 0.7843,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Mainz",
+      "away_team": "1. FC Köln",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/1.png",
+      "p_home": 0.5343,
+      "p_draw": 0.2259,
+      "p_away": 0.2398,
+      "pick_1x2": "H",
+      "p_over25": 0.5958,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Augsburg",
+      "away_team": "SC Paderborn",
+      "home_crest": "https://crests.football-data.org/16.png",
+      "away_crest": "https://crests.football-data.org/29.png",
+      "p_home": 0.4851,
+      "p_draw": 0.2336,
+      "p_away": 0.2813,
+      "pick_1x2": "H",
+      "p_over25": 0.596,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2026-12-19T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Valencia",
+      "away_team": "Espanyol",
+      "home_crest": "https://crests.football-data.org/95.png",
+      "away_crest": "https://crests.football-data.org/80.png",
+      "p_home": 0.3941,
+      "p_draw": 0.331,
+      "p_away": 0.2748,
+      "pick_1x2": "H",
+      "p_over25": 0.3083,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
     },
     {
       "utc_date": "2026-12-19T17:30:00Z",
@@ -9211,6 +9295,44 @@
     {
       "utc_date": "2026-12-19T15:00:00Z",
       "competition": "PL",
+      "home_team": "Leeds United",
+      "away_team": "Fulham",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/63.png",
+      "p_home": 0.4822,
+      "p_draw": 0.3132,
+      "p_away": 0.2046,
+      "pick_1x2": "H",
+      "actual_1x2": "H",
+      "correct_1x2": 1,
+      "correct_ou": 0,
+      "correct_score": 0,
+      "home_goals": 3,
+      "away_goals": 0,
+      "rps_1x2": 0.155
+    },
+    {
+      "utc_date": "2026-12-19T15:00:00Z",
+      "competition": "PL",
+      "home_team": "Man City",
+      "away_team": "Hull City",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/322.png",
+      "p_home": 0.5049,
+      "p_draw": 0.2852,
+      "p_away": 0.2099,
+      "pick_1x2": "H",
+      "actual_1x2": "H",
+      "correct_1x2": 1,
+      "correct_ou": 0,
+      "correct_score": 0,
+      "home_goals": 2,
+      "away_goals": 1,
+      "rps_1x2": 0.1446
+    },
+    {
+      "utc_date": "2026-12-19T15:00:00Z",
+      "competition": "PL",
       "home_team": "Bournemouth",
       "away_team": "Coventry City",
       "home_crest": "https://crests.football-data.org/bournemouth.png",
@@ -9242,8 +9364,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.2049
     },
     {
@@ -9261,8 +9383,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 4,
-      "away_goals": 1,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.0548
     },
     {
@@ -9280,8 +9402,8 @@
       "correct_1x2": 0,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 2,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1715
     },
     {
@@ -9299,8 +9421,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 3,
-      "away_goals": 2,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.1721
     },
     {
@@ -9337,8 +9459,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 4,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.0715
     },
     {
@@ -10119,49 +10241,11 @@
       "home_goals": 0,
       "away_goals": 0,
       "rps_1x2": 0.1402
-    },
-    {
-      "utc_date": "2026-12-12T15:00:00Z",
-      "competition": "PL",
-      "home_team": "Fulham",
-      "away_team": "Brentford",
-      "home_crest": "https://crests.football-data.org/63.png",
-      "away_crest": "https://crests.football-data.org/402.png",
-      "p_home": 0.257,
-      "p_draw": 0.2924,
-      "p_away": 0.4506,
-      "pick_1x2": "A",
-      "actual_1x2": "A",
-      "correct_1x2": 1,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 0,
-      "away_goals": 2,
-      "rps_1x2": 0.1839
-    },
-    {
-      "utc_date": "2026-12-12T14:30:00Z",
-      "competition": "BL1",
-      "home_team": "SC Paderborn",
-      "away_team": "Elversberg",
-      "home_crest": "https://crests.football-data.org/29.png",
-      "away_crest": "https://crests.football-data.org/719.png",
-      "p_home": 0.6157,
-      "p_draw": 0.1921,
-      "p_away": 0.1922,
-      "pick_1x2": "H",
-      "actual_1x2": "A",
-      "correct_1x2": 0,
-      "correct_ou": 1,
-      "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 4,
-      "rps_1x2": 0.5158
     }
   ],
   "counts": {
     "predictions": 751,
-    "evaluated": 713,
-    "pending": 38
+    "evaluated": 715,
+    "pending": 36
   }
 }
