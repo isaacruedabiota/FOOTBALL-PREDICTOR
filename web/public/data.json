@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:01:09.229552+00:00",
+  "generated_at": "2026-12-19T13:01:09.052582+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8585,21 +8585,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-19T12:30:00Z",
-      "competition": "PL",
-      "home_team": "Brentford",
-      "away_team": "Newcastle",
-      "home_crest": "https://crests.football-data.org/402.png",
-      "away_crest": "https://crests.football-data.org/67.png",
-      "p_home": 0.6165,
-      "p_draw": 0.2289,
-      "p_away": 0.1546,
-      "pick_1x2": "H",
-      "p_over25": 0.5744,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
     {
       "utc_date": "2026-12-19T13:00:00Z",
       "competition": "PD",
