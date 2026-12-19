@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:01:09.052582+00:00",
+  "generated_at": "2026-12-19T14:01:12.744602+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8586,6 +8586,21 @@
   },
   "upcoming": [
     {
+      "utc_date": "2026-12-18T19:30:00Z",
+      "competition": "BL1",
+      "home_team": "Bayern",
+      "away_team": "Bremen",
+      "home_crest": "https://crests.football-data.org/5.png",
+      "away_crest": "https://crests.football-data.org/12.png",
+      "p_home": 0.8617,
+      "p_draw": 0.0887,
+      "p_away": 0.0496,
+      "pick_1x2": "H",
+      "p_over25": 0.8147,
+      "pred_home_goals": 3,
+      "pred_away_goals": 0
+    },
+    {
       "utc_date": "2026-12-19T13:00:00Z",
       "competition": "PD",
       "home_team": "Sevilla FC",
@@ -9296,8 +9311,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": 2,
-      "away_goals": 0,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.0108
     },
     {
