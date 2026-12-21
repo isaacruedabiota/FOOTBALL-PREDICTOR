@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:01:08.259338+00:00",
+  "generated_at": "2026-12-21T21:01:08.886866+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8993,36 +8993,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-21T20:00:00Z",
-      "competition": "PL",
-      "home_team": "Chelsea",
-      "away_team": "Aston Villa",
-      "home_crest": "https://crests.football-data.org/61.png",
-      "away_crest": "https://crests.football-data.org/58.png",
-      "p_home": 0.4879,
-      "p_draw": 0.2249,
-      "p_away": 0.2872,
-      "pick_1x2": "H",
-      "p_over25": 0.7333,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-21T20:00:00Z",
-      "competition": "PD",
-      "home_team": "Athletic",
-      "away_team": "Real Betis",
-      "home_crest": "https://crests.football-data.org/77.png",
-      "away_crest": "https://crests.football-data.org/90.png",
-      "p_home": 0.4024,
-      "p_draw": 0.256,
-      "p_away": 0.3416,
-      "pick_1x2": "H",
-      "p_over25": 0.5871,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
     {
       "utc_date": "2026-12-26T12:30:00Z",
       "competition": "PL",
