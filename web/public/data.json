@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:01:08.665726+00:00",
+  "generated_at": "2026-12-22T20:01:08.832612+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9316,6 +9316,21 @@
       "p_over25": 0.759,
       "pred_home_goals": 1,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-01T20:00:00Z",
+      "competition": "PL",
+      "home_team": "Leeds United",
+      "away_team": "Everton",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/62.png",
+      "p_home": 0.5181,
+      "p_draw": 0.2968,
+      "p_away": 0.1851,
+      "pick_1x2": "H",
+      "p_over25": 0.3922,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -10271,8 +10286,8 @@
     }
   ],
   "counts": {
-    "predictions": 761,
+    "predictions": 762,
     "evaluated": 741,
-    "pending": 20
+    "pending": 21
   }
 }
