@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:01:07.335178+00:00",
+  "generated_at": "2026-12-23T14:01:07.879186+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9376,6 +9376,36 @@
       "p_over25": 0.5689,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-02T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Torino",
+      "away_team": "Venezia FC",
+      "home_crest": "https://crests.football-data.org/586.png",
+      "away_crest": "https://crests.football-data.org/454.png",
+      "p_home": 0.588,
+      "p_draw": 0.235,
+      "p_away": 0.177,
+      "pick_1x2": "H",
+      "p_over25": 0.3931,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-02T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Fiorentina",
+      "away_team": "Lazio",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/110.png",
+      "p_home": 0.1777,
+      "p_draw": 0.1876,
+      "p_away": 0.6347,
+      "pick_1x2": "A",
+      "p_over25": 0.5928,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10331,8 +10361,8 @@
     }
   ],
   "counts": {
-    "predictions": 765,
+    "predictions": 767,
     "evaluated": 741,
-    "pending": 24
+    "pending": 26
   }
 }
