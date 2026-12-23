@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:01:06.851748+00:00",
+  "generated_at": "2026-12-23T18:01:07.496116+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9526,6 +9526,36 @@
       "p_over25": 0.897,
       "pred_home_goals": 3,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-02T17:30:00Z",
+      "competition": "PL",
+      "home_team": "Bournemouth",
+      "away_team": "Aston Villa",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/58.png",
+      "p_home": 0.389,
+      "p_draw": 0.2653,
+      "p_away": 0.3457,
+      "pick_1x2": "H",
+      "p_over25": 0.6017,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-02T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Real Sociedad",
+      "away_team": "Osasuna",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/79.png",
+      "p_home": 0.5653,
+      "p_draw": 0.2261,
+      "p_away": 0.2086,
+      "pick_1x2": "H",
+      "p_over25": 0.6481,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10481,8 +10511,8 @@
     }
   ],
   "counts": {
-    "predictions": 775,
+    "predictions": 777,
     "evaluated": 741,
-    "pending": 34
+    "pending": 36
   }
 }
