@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:01:08.064573+00:00",
+  "generated_at": "2026-12-23T12:01:08.057814+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9331,6 +9331,21 @@
       "p_over25": 0.3922,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-02T11:30:00Z",
+      "competition": "SA",
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/107.png",
+      "p_home": 0.3599,
+      "p_draw": 0.3037,
+      "p_away": 0.3364,
+      "pick_1x2": "H",
+      "p_over25": 0.2759,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -10286,8 +10301,8 @@
     }
   ],
   "counts": {
-    "predictions": 762,
+    "predictions": 763,
     "evaluated": 741,
-    "pending": 21
+    "pending": 22
   }
 }
