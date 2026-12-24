@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:01:06.931156+00:00",
+  "generated_at": "2026-12-24T20:01:07.391593+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9841,6 +9841,51 @@
       "p_over25": 0.5506,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Bologna",
+      "away_team": "Juventus",
+      "home_crest": "https://crests.football-data.org/103.png",
+      "away_crest": "https://crests.football-data.org/109.png",
+      "p_home": 0.3152,
+      "p_draw": 0.2549,
+      "p_away": 0.4299,
+      "pick_1x2": "A",
+      "p_over25": 0.4215,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T19:45:00Z",
+      "competition": "FL1",
+      "home_team": "RC Lens",
+      "away_team": "PSG",
+      "home_crest": "https://crests.football-data.org/546.png",
+      "away_crest": "https://crests.football-data.org/524.png",
+      "p_home": 0.2442,
+      "p_draw": 0.2271,
+      "p_away": 0.5287,
+      "pick_1x2": "A",
+      "p_over25": 0.5933,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Celta",
+      "away_team": "Deportivo",
+      "home_crest": "https://crests.football-data.org/558.png",
+      "away_crest": "https://crests.football-data.org/560.png",
+      "p_home": 0.4623,
+      "p_draw": 0.3082,
+      "p_away": 0.2294,
+      "pick_1x2": "H",
+      "p_over25": 0.3711,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10796,8 +10841,8 @@
     }
   ],
   "counts": {
-    "predictions": 796,
+    "predictions": 799,
     "evaluated": 741,
-    "pending": 55
+    "pending": 58
   }
 }
