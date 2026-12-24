@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:01:06.973083+00:00",
+  "generated_at": "2026-12-24T12:01:07.608171+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9646,6 +9646,21 @@
       "p_over25": 0.6259,
       "pred_home_goals": 0,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-03T11:30:00Z",
+      "competition": "SA",
+      "home_team": "Inter",
+      "away_team": "Sassuolo",
+      "home_crest": "https://crests.football-data.org/108.png",
+      "away_crest": "https://crests.football-data.org/471.png",
+      "p_home": 0.8149,
+      "p_draw": 0.0998,
+      "p_away": 0.0852,
+      "pick_1x2": "H",
+      "p_over25": 0.8627,
+      "pred_home_goals": 3,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10601,8 +10616,8 @@
     }
   ],
   "counts": {
-    "predictions": 783,
+    "predictions": 784,
     "evaluated": 741,
-    "pending": 42
+    "pending": 43
   }
 }
