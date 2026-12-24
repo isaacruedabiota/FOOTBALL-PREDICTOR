@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:01:07.791310+00:00",
+  "generated_at": "2026-12-24T18:01:07.494110+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9811,6 +9811,36 @@
       "p_over25": 0.3135,
       "pred_home_goals": 0,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Santander",
+      "away_team": "Athletic",
+      "home_crest": "https://crests.football-data.org/5335.png",
+      "away_crest": "https://crests.football-data.org/77.png",
+      "p_home": 0.2495,
+      "p_draw": 0.2238,
+      "p_away": 0.5267,
+      "pick_1x2": "A",
+      "p_over25": 0.6984,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T17:30:00Z",
+      "competition": "PD",
+      "home_team": "Málaga",
+      "away_team": "Elche",
+      "home_crest": "https://crests.football-data.org/84.png",
+      "away_crest": "https://crests.football-data.org/285.png",
+      "p_home": 0.2236,
+      "p_draw": 0.2549,
+      "p_away": 0.5215,
+      "pick_1x2": "A",
+      "p_over25": 0.5506,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10766,8 +10796,8 @@
     }
   ],
   "counts": {
-    "predictions": 794,
+    "predictions": 796,
     "evaluated": 741,
-    "pending": 53
+    "pending": 55
   }
 }
