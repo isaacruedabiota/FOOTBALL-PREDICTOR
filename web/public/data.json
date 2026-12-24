@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:01:08.046180+00:00",
+  "generated_at": "2026-12-24T14:01:07.262386+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9676,6 +9676,66 @@
       "p_over25": 0.6118,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Udinese",
+      "away_team": "Atalanta",
+      "home_crest": "https://crests.football-data.org/115.png",
+      "away_crest": "https://crests.football-data.org/102.png",
+      "p_home": 0.277,
+      "p_draw": 0.2124,
+      "p_away": 0.5106,
+      "pick_1x2": "A",
+      "p_over25": 0.596,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Como 1907",
+      "away_team": "Lecce",
+      "home_crest": "https://crests.football-data.org/7397.png",
+      "away_crest": "https://crests.football-data.org/5890.png",
+      "p_home": 0.7558,
+      "p_draw": 0.1657,
+      "p_away": 0.0785,
+      "pick_1x2": "H",
+      "p_over25": 0.4588,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-03T14:00:00Z",
+      "competition": "FL1",
+      "home_team": "Le Mans",
+      "away_team": "Olympique Lyon",
+      "home_crest": "https://crests.football-data.org/535.png",
+      "away_crest": "https://crests.football-data.org/523.png",
+      "p_home": 0.2902,
+      "p_draw": 0.261,
+      "p_away": 0.4488,
+      "pick_1x2": "A",
+      "p_over25": 0.481,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T14:00:00Z",
+      "competition": "PL",
+      "home_team": "Chelsea",
+      "away_team": "Newcastle",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/67.png",
+      "p_home": 0.4277,
+      "p_draw": 0.2489,
+      "p_away": 0.3234,
+      "pick_1x2": "H",
+      "p_over25": 0.6621,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10631,8 +10691,8 @@
     }
   ],
   "counts": {
-    "predictions": 785,
+    "predictions": 789,
     "evaluated": 741,
-    "pending": 44
+    "pending": 48
   }
 }
