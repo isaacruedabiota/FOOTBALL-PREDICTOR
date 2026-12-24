@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:01:07.608171+00:00",
+  "generated_at": "2026-12-24T13:01:08.046180+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9661,6 +9661,21 @@
       "p_over25": 0.8627,
       "pred_home_goals": 3,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Villarreal",
+      "away_team": "Sevilla FC",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/559.png",
+      "p_home": 0.5471,
+      "p_draw": 0.2371,
+      "p_away": 0.2157,
+      "pick_1x2": "H",
+      "p_over25": 0.6118,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10616,8 +10631,8 @@
     }
   ],
   "counts": {
-    "predictions": 784,
+    "predictions": 785,
     "evaluated": 741,
-    "pending": 43
+    "pending": 44
   }
 }
