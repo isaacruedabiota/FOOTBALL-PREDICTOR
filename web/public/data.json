@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:01:08.415820+00:00",
+  "generated_at": "2026-12-24T16:01:08.249281+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9736,6 +9736,21 @@
       "p_over25": 0.6621,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-03T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Real Madrid",
+      "away_team": "Getafe",
+      "home_crest": "https://crests.football-data.org/86.png",
+      "away_crest": "https://crests.football-data.org/82.png",
+      "p_home": 0.7997,
+      "p_draw": 0.1634,
+      "p_away": 0.0369,
+      "pick_1x2": "H",
+      "p_over25": 0.4506,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -10691,8 +10706,8 @@
     }
   ],
   "counts": {
-    "predictions": 789,
+    "predictions": 790,
     "evaluated": 741,
-    "pending": 48
+    "pending": 49
   }
 }
