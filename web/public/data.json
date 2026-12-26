@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:01:07.559800+00:00",
+  "generated_at": "2026-12-26T21:01:08.042134+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9090,21 +9090,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-26T20:00:00Z",
-      "competition": "PL",
-      "home_team": "Newcastle",
-      "away_team": "Man City",
-      "home_crest": "https://crests.football-data.org/67.png",
-      "away_crest": "https://crests.football-data.org/65.png",
-      "p_home": 0.2571,
-      "p_draw": 0.2627,
-      "p_away": 0.4803,
-      "pick_1x2": "A",
-      "p_over25": 0.5732,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-27T14:00:00Z",
       "competition": "PL",
       "home_team": "Coventry City",
@@ -9988,6 +9973,21 @@
       "p_over25": 0.5711,
       "pred_home_goals": 2,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-05T20:15:00Z",
+      "competition": "PL",
+      "home_team": "Sunderland",
+      "away_team": "Liverpool",
+      "home_crest": "https://crests.football-data.org/71.png",
+      "away_crest": "https://crests.football-data.org/64.png",
+      "p_home": 0.2545,
+      "p_draw": 0.308,
+      "p_away": 0.4375,
+      "pick_1x2": "A",
+      "p_over25": 0.4178,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -10943,8 +10943,8 @@
     }
   ],
   "counts": {
-    "predictions": 807,
+    "predictions": 808,
     "evaluated": 747,
-    "pending": 60
+    "pending": 61
   }
 }
