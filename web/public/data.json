@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:01:07.886717+00:00",
+  "generated_at": "2026-12-27T14:01:08.756260+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10015,6 +10015,36 @@
       "p_over25": 0.5461,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-06T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Frosinone",
+      "away_team": "Bologna",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/103.png",
+      "p_home": 0.4365,
+      "p_draw": 0.1905,
+      "p_away": 0.373,
+      "pick_1x2": "H",
+      "p_over25": 0.7866,
+      "pred_home_goals": 2,
+      "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-06T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Lecce",
+      "away_team": "Parma",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/112.png",
+      "p_home": 0.3818,
+      "p_draw": 0.3081,
+      "p_away": 0.3102,
+      "pick_1x2": "H",
+      "p_over25": 0.264,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -10970,8 +11000,8 @@
     }
   ],
   "counts": {
-    "predictions": 809,
+    "predictions": 811,
     "evaluated": 748,
-    "pending": 61
+    "pending": 63
   }
 }
