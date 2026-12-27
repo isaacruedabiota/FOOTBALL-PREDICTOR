@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:01:08.570379+00:00",
+  "generated_at": "2026-12-27T12:01:08.910946+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10000,6 +10000,21 @@
       "p_over25": 0.4178,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-06T11:30:00Z",
+      "competition": "SA",
+      "home_team": "Juventus",
+      "away_team": "Torino",
+      "home_crest": "https://crests.football-data.org/109.png",
+      "away_crest": "https://crests.football-data.org/586.png",
+      "p_home": 0.6305,
+      "p_draw": 0.1954,
+      "p_away": 0.174,
+      "pick_1x2": "H",
+      "p_over25": 0.5461,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -10955,8 +10970,8 @@
     }
   ],
   "counts": {
-    "predictions": 808,
+    "predictions": 809,
     "evaluated": 748,
-    "pending": 60
+    "pending": 61
   }
 }
