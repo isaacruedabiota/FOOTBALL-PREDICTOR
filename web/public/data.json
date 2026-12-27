@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:01:08.756260+00:00",
+  "generated_at": "2026-12-27T15:01:09.226520+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9101,21 +9101,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2026-12-27T14:00:00Z",
-      "competition": "PL",
-      "home_team": "Coventry City",
-      "away_team": "Chelsea",
-      "home_crest": "https://crests.football-data.org/1076.png",
-      "away_crest": "https://crests.football-data.org/61.png",
-      "p_home": 0.1773,
-      "p_draw": 0.1875,
-      "p_away": 0.6352,
-      "pick_1x2": "A",
-      "p_over25": 0.7777,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
     {
       "utc_date": "2026-12-27T16:30:00Z",
       "competition": "PL",
