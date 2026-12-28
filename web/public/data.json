@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:01:26.283082+00:00",
+  "generated_at": "2026-12-28T11:01:40.341306+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9138,51 +9138,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-27T14:00:00Z",
-      "competition": "PL",
-      "home_team": "Coventry City",
-      "away_team": "Chelsea",
-      "home_crest": "https://crests.football-data.org/1076.png",
-      "away_crest": "https://crests.football-data.org/61.png",
-      "p_home": 0.1773,
-      "p_draw": 0.1875,
-      "p_away": 0.6352,
-      "pick_1x2": "A",
-      "p_over25": 0.7777,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
-    {
-      "utc_date": "2026-12-27T16:30:00Z",
-      "competition": "PL",
-      "home_team": "Man United",
-      "away_team": "Nottingham",
-      "home_crest": "https://crests.football-data.org/66.png",
-      "away_crest": "https://crests.football-data.org/351.png",
-      "p_home": 0.4022,
-      "p_draw": 0.2765,
-      "p_away": 0.3213,
-      "pick_1x2": "H",
-      "p_over25": 0.5504,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-27T19:00:00Z",
-      "competition": "PL",
-      "home_team": "Crystal Palace",
-      "away_team": "Arsenal",
-      "home_crest": "https://crests.football-data.org/354.png",
-      "away_crest": "https://crests.football-data.org/57.png",
-      "p_home": 0.098,
-      "p_draw": 0.1965,
-      "p_away": 0.7055,
-      "pick_1x2": "A",
-      "p_over25": 0.5804,
-      "pred_home_goals": 0,
-      "pred_away_goals": 2
-    },
-    {
       "utc_date": "2026-12-29T19:30:00Z",
       "competition": "PL",
       "home_team": "Hull City",
@@ -10189,8 +10144,8 @@
       "correct_1x2": 0,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 1,
       "rps_1x2": 0.2537
     },
     {
@@ -10208,8 +10163,8 @@
       "correct_1x2": 1,
       "correct_ou": 0,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 2,
+      "away_goals": 0,
       "rps_1x2": 0.2303
     },
     {
@@ -10227,8 +10182,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": null,
-      "away_goals": null,
+      "home_goals": 1,
+      "away_goals": 3,
       "rps_1x2": 0.0822
     },
     {
