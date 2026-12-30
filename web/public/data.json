@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:01:08.893016+00:00",
+  "generated_at": "2026-12-30T13:01:07.136798+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10192,6 +10192,21 @@
       "p_over25": 0.2363,
       "pred_home_goals": 0,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-09T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Atleti",
+      "away_team": "Santander",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/5335.png",
+      "p_home": 0.8243,
+      "p_draw": 0.1083,
+      "p_away": 0.0674,
+      "pick_1x2": "H",
+      "p_over25": 0.8437,
+      "pred_home_goals": 3,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11147,8 +11162,8 @@
     }
   ],
   "counts": {
-    "predictions": 822,
+    "predictions": 823,
     "evaluated": 754,
-    "pending": 68
+    "pending": 69
   }
 }
