@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:01:08.515826+00:00",
+  "generated_at": "2026-12-30T18:01:08.194589+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10327,6 +10327,21 @@
       "p_over25": 0.5432,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-09T17:30:00Z",
+      "competition": "BL1",
+      "home_team": "M'gladbach",
+      "away_team": "Bayern",
+      "home_crest": "https://crests.football-data.org/18.png",
+      "away_crest": "https://crests.football-data.org/5.png",
+      "p_home": 0.0985,
+      "p_draw": 0.1401,
+      "p_away": 0.7614,
+      "pick_1x2": "A",
+      "p_over25": 0.7519,
+      "pred_home_goals": 1,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -11282,8 +11297,8 @@
     }
   ],
   "counts": {
-    "predictions": 831,
+    "predictions": 832,
     "evaluated": 754,
-    "pending": 77
+    "pending": 78
   }
 }
