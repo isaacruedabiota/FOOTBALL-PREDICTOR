@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:01:07.989476+00:00",
+  "generated_at": "2026-12-30T15:01:08.359563+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10222,6 +10222,81 @@
       "p_over25": 0.9303,
       "pred_home_goals": 2,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-09T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Stuttgart",
+      "away_team": "Augsburg",
+      "home_crest": "https://crests.football-data.org/10.png",
+      "away_crest": "https://crests.football-data.org/16.png",
+      "p_home": 0.5366,
+      "p_draw": 0.1998,
+      "p_away": 0.2636,
+      "pick_1x2": "H",
+      "p_over25": 0.7607,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-09T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "1. FC Köln",
+      "away_team": "Freiburg",
+      "home_crest": "https://crests.football-data.org/1.png",
+      "away_crest": "https://crests.football-data.org/17.png",
+      "p_home": 0.3505,
+      "p_draw": 0.2595,
+      "p_away": 0.39,
+      "pick_1x2": "A",
+      "p_over25": 0.5288,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-09T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Frankfurt",
+      "away_team": "Schalke",
+      "home_crest": "https://crests.football-data.org/19.png",
+      "away_crest": "https://crests.football-data.org/6.png",
+      "p_home": 0.6136,
+      "p_draw": 0.2268,
+      "p_away": 0.1596,
+      "pick_1x2": "H",
+      "p_over25": 0.5035,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-09T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Hoffenheim",
+      "away_team": "Elversberg",
+      "home_crest": "https://crests.football-data.org/2.png",
+      "away_crest": "https://crests.football-data.org/719.png",
+      "p_home": 0.5564,
+      "p_draw": 0.1882,
+      "p_away": 0.2554,
+      "pick_1x2": "H",
+      "p_over25": 0.8066,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-09T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "SC Paderborn",
+      "away_team": "RB Leipzig",
+      "home_crest": "https://crests.football-data.org/29.png",
+      "away_crest": "https://crests.football-data.org/721.png",
+      "p_home": 0.3072,
+      "p_draw": 0.2192,
+      "p_away": 0.4737,
+      "pick_1x2": "A",
+      "p_over25": 0.7004,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11177,8 +11252,8 @@
     }
   ],
   "counts": {
-    "predictions": 824,
+    "predictions": 829,
     "evaluated": 754,
-    "pending": 70
+    "pending": 75
   }
 }
