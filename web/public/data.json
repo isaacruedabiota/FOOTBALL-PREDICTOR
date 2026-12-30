@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:01:08.359563+00:00",
+  "generated_at": "2026-12-30T16:01:08.357766+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10297,6 +10297,21 @@
       "p_over25": 0.7004,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-09T15:15:00Z",
+      "competition": "PD",
+      "home_team": "Deportivo",
+      "away_team": "Rayo Vallecano",
+      "home_crest": "https://crests.football-data.org/560.png",
+      "away_crest": "https://crests.football-data.org/87.png",
+      "p_home": 0.3937,
+      "p_draw": 0.3007,
+      "p_away": 0.3057,
+      "pick_1x2": "H",
+      "p_over25": 0.4318,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11252,8 +11267,8 @@
     }
   ],
   "counts": {
-    "predictions": 829,
+    "predictions": 830,
     "evaluated": 754,
-    "pending": 75
+    "pending": 76
   }
 }
