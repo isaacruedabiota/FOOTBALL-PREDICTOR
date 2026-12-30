@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:01:08.127347+00:00",
+  "generated_at": "2026-12-30T20:01:11.615220+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9174,81 +9174,6 @@
   },
   "upcoming": [
     {
-      "utc_date": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "home_team": "Fulham",
-      "away_team": "Arsenal",
-      "home_crest": "https://crests.football-data.org/63.png",
-      "away_crest": "https://crests.football-data.org/57.png",
-      "p_home": 0.1378,
-      "p_draw": 0.2782,
-      "p_away": 0.584,
-      "pick_1x2": "A",
-      "p_over25": 0.3842,
-      "pred_home_goals": 0,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "home_team": "Coventry City",
-      "away_team": "Brentford",
-      "home_crest": "https://crests.football-data.org/1076.png",
-      "away_crest": "https://crests.football-data.org/402.png",
-      "p_home": 0.1349,
-      "p_draw": 0.1991,
-      "p_away": 0.6661,
-      "pick_1x2": "A",
-      "p_over25": 0.6607,
-      "pred_home_goals": 1,
-      "pred_away_goals": 2
-    },
-    {
-      "utc_date": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "home_team": "Newcastle",
-      "away_team": "Nottingham",
-      "home_crest": "https://crests.football-data.org/67.png",
-      "away_crest": "https://crests.football-data.org/351.png",
-      "p_home": 0.4526,
-      "p_draw": 0.2888,
-      "p_away": 0.2586,
-      "pick_1x2": "H",
-      "p_over25": 0.4786,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "home_team": "Man United",
-      "away_team": "Sunderland",
-      "home_crest": "https://crests.football-data.org/66.png",
-      "away_crest": "https://crests.football-data.org/71.png",
-      "p_home": 0.4942,
-      "p_draw": 0.2671,
-      "p_away": 0.2387,
-      "pick_1x2": "H",
-      "p_over25": 0.5431,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2026-12-30T19:30:00Z",
-      "competition": "PL",
-      "home_team": "Crystal Palace",
-      "away_team": "Bournemouth",
-      "home_crest": "https://crests.football-data.org/354.png",
-      "away_crest": "https://crests.football-data.org/bournemouth.png",
-      "p_home": 0.2772,
-      "p_draw": 0.2532,
-      "p_away": 0.4696,
-      "pick_1x2": "A",
-      "p_over25": 0.6234,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
       "utc_date": "2026-12-30T20:15:00Z",
       "competition": "PL",
       "home_team": "Aston Villa",
@@ -10342,6 +10267,36 @@
       "p_over25": 0.7519,
       "pred_home_goals": 1,
       "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-09T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Bologna",
+      "away_team": "Genoa",
+      "home_crest": "https://crests.football-data.org/103.png",
+      "away_crest": "https://crests.football-data.org/107.png",
+      "p_home": 0.5579,
+      "p_draw": 0.2397,
+      "p_away": 0.2025,
+      "pick_1x2": "H",
+      "p_over25": 0.4045,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-09T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Real Madrid",
+      "away_team": "Levante",
+      "home_crest": "https://crests.football-data.org/86.png",
+      "away_crest": "https://crests.football-data.org/88.png",
+      "p_home": 0.848,
+      "p_draw": 0.1094,
+      "p_away": 0.0426,
+      "pick_1x2": "H",
+      "p_over25": 0.7226,
+      "pred_home_goals": 3,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -11297,8 +11252,8 @@
     }
   ],
   "counts": {
-    "predictions": 832,
+    "predictions": 834,
     "evaluated": 754,
-    "pending": 78
+    "pending": 80
   }
 }
