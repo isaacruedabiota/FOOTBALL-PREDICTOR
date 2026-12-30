@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:01:07.136798+00:00",
+  "generated_at": "2026-12-30T14:01:07.989476+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10207,6 +10207,21 @@
       "p_over25": 0.8437,
       "pred_home_goals": 3,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-09T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Monza",
+      "away_team": "Frosinone",
+      "home_crest": "https://crests.football-data.org/5911.png",
+      "away_crest": "https://crests.football-data.org/470.png",
+      "p_home": 0.4101,
+      "p_draw": 0.165,
+      "p_away": 0.4249,
+      "pick_1x2": "A",
+      "p_over25": 0.9303,
+      "pred_home_goals": 2,
+      "pred_away_goals": 2
     }
   ],
   "recent": [
@@ -11162,8 +11177,8 @@
     }
   ],
   "counts": {
-    "predictions": 823,
+    "predictions": 824,
     "evaluated": 754,
-    "pending": 69
+    "pending": 70
   }
 }
