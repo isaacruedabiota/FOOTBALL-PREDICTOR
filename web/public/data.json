@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:01:07.276228+00:00",
+  "generated_at": "2026-12-31T20:01:08.031209+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10501,6 +10501,36 @@
       "p_over25": 0.5499,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-10T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Inter",
+      "away_team": "Juventus",
+      "home_crest": "https://crests.football-data.org/108.png",
+      "away_crest": "https://crests.football-data.org/109.png",
+      "p_home": 0.5206,
+      "p_draw": 0.195,
+      "p_away": 0.2844,
+      "pick_1x2": "H",
+      "p_over25": 0.7054,
+      "pred_home_goals": 2,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-10T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Osasuna",
+      "away_team": "Barça",
+      "home_crest": "https://crests.football-data.org/79.png",
+      "away_crest": "https://crests.football-data.org/81.png",
+      "p_home": 0.0508,
+      "p_draw": 0.1055,
+      "p_away": 0.8436,
+      "pick_1x2": "A",
+      "p_over25": 0.7873,
+      "pred_home_goals": 0,
+      "pred_away_goals": 3
     }
   ],
   "recent": [
@@ -11456,8 +11486,8 @@
     }
   ],
   "counts": {
-    "predictions": 844,
+    "predictions": 846,
     "evaluated": 761,
-    "pending": 83
+    "pending": 85
   }
 }
