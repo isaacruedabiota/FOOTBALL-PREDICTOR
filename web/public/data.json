@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:01:07.398483+00:00",
+  "generated_at": "2026-12-31T14:01:07.554469+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10381,6 +10381,36 @@
       "p_over25": 0.6895,
       "pred_home_goals": 1,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-10T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Fiorentina",
+      "away_team": "Lecce",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/5890.png",
+      "p_home": 0.5103,
+      "p_draw": 0.2391,
+      "p_away": 0.2506,
+      "pick_1x2": "H",
+      "p_over25": 0.4486,
+      "pred_home_goals": 1,
+      "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-10T14:00:00Z",
+      "competition": "SA",
+      "home_team": "Parma",
+      "away_team": "Venezia FC",
+      "home_crest": "https://crests.football-data.org/112.png",
+      "away_crest": "https://crests.football-data.org/454.png",
+      "p_home": 0.3995,
+      "p_draw": 0.336,
+      "p_away": 0.2645,
+      "pick_1x2": "H",
+      "p_over25": 0.2031,
+      "pred_home_goals": 0,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -11336,8 +11366,8 @@
     }
   ],
   "counts": {
-    "predictions": 836,
+    "predictions": 838,
     "evaluated": 761,
-    "pending": 75
+    "pending": 77
   }
 }
