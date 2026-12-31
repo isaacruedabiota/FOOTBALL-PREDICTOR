@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:01:08.275679+00:00",
+  "generated_at": "2026-12-31T17:01:08.594452+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10456,6 +10456,36 @@
       "p_over25": 0.5738,
       "pred_home_goals": 2,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-10T16:30:00Z",
+      "competition": "BL1",
+      "home_team": "HSV",
+      "away_team": "Leverkusen",
+      "home_crest": "https://crests.football-data.org/7.png",
+      "away_crest": "https://crests.football-data.org/3.png",
+      "p_home": 0.1874,
+      "p_draw": 0.2125,
+      "p_away": 0.6001,
+      "pick_1x2": "A",
+      "p_over25": 0.6096,
+      "pred_home_goals": 1,
+      "pred_away_goals": 2
+    },
+    {
+      "utc_date": "2027-01-10T17:00:00Z",
+      "competition": "SA",
+      "home_team": "Torino",
+      "away_team": "Atalanta",
+      "home_crest": "https://crests.football-data.org/586.png",
+      "away_crest": "https://crests.football-data.org/102.png",
+      "p_home": 0.3251,
+      "p_draw": 0.2152,
+      "p_away": 0.4597,
+      "pick_1x2": "A",
+      "p_over25": 0.614,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11411,8 +11441,8 @@
     }
   ],
   "counts": {
-    "predictions": 841,
+    "predictions": 843,
     "evaluated": 761,
-    "pending": 80
+    "pending": 82
   }
 }
