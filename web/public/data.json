@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:01:07.554469+00:00",
+  "generated_at": "2026-12-31T15:01:10.315049+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10411,6 +10411,21 @@
       "p_over25": 0.2031,
       "pred_home_goals": 0,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-10T14:30:00Z",
+      "competition": "BL1",
+      "home_team": "Bremen",
+      "away_team": "Union Berlin",
+      "home_crest": "https://crests.football-data.org/12.png",
+      "away_crest": "https://crests.football-data.org/28.png",
+      "p_home": 0.6373,
+      "p_draw": 0.2075,
+      "p_away": 0.1553,
+      "pick_1x2": "H",
+      "p_over25": 0.5757,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     }
   ],
   "recent": [
@@ -11366,8 +11381,8 @@
     }
   ],
   "counts": {
-    "predictions": 838,
+    "predictions": 839,
     "evaluated": 761,
-    "pending": 77
+    "pending": 78
   }
 }
