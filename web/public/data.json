@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:01:09.164019+00:00",
+  "generated_at": "2026-12-31T13:01:07.398483+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10366,6 +10366,21 @@
       "p_over25": 0.415,
       "pred_home_goals": 1,
       "pred_away_goals": 0
+    },
+    {
+      "utc_date": "2027-01-10T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Alavés",
+      "away_team": "Real Sociedad",
+      "home_crest": "https://crests.football-data.org/263.png",
+      "away_crest": "https://crests.football-data.org/92.png",
+      "p_home": 0.504,
+      "p_draw": 0.2294,
+      "p_away": 0.2667,
+      "pick_1x2": "H",
+      "p_over25": 0.6895,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11321,8 +11336,8 @@
     }
   ],
   "counts": {
-    "predictions": 835,
+    "predictions": 836,
     "evaluated": 761,
-    "pending": 74
+    "pending": 75
   }
 }
