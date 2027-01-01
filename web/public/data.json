@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:01:09.788517+00:00",
+  "generated_at": "2027-01-01T18:01:11.009884+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10531,6 +10531,21 @@
       "p_over25": 0.7873,
       "pred_home_goals": 0,
       "pred_away_goals": 3
+    },
+    {
+      "utc_date": "2027-01-11T17:30:00Z",
+      "competition": "SA",
+      "home_team": "Cagliari",
+      "away_team": "Sassuolo",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/471.png",
+      "p_home": 0.3549,
+      "p_draw": 0.2611,
+      "p_away": 0.384,
+      "pick_1x2": "A",
+      "p_over25": 0.4056,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11486,8 +11501,8 @@
     }
   ],
   "counts": {
-    "predictions": 846,
+    "predictions": 847,
     "evaluated": 761,
-    "pending": 85
+    "pending": 86
   }
 }
