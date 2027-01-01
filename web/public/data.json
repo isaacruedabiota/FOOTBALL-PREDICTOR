@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:01:07.890547+00:00",
+  "generated_at": "2027-01-01T20:01:08.718511+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -10546,6 +10546,36 @@
       "p_over25": 0.4056,
       "pred_home_goals": 0,
       "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-11T19:45:00Z",
+      "competition": "SA",
+      "home_team": "Udinese",
+      "away_team": "Napoli",
+      "home_crest": "https://crests.football-data.org/115.png",
+      "away_crest": "https://crests.football-data.org/113.png",
+      "p_home": 0.2285,
+      "p_draw": 0.2362,
+      "p_away": 0.5353,
+      "pick_1x2": "A",
+      "p_over25": 0.4415,
+      "pred_home_goals": 0,
+      "pred_away_goals": 1
+    },
+    {
+      "utc_date": "2027-01-11T20:00:00Z",
+      "competition": "PD",
+      "home_team": "Sevilla FC",
+      "away_team": "Celta",
+      "home_crest": "https://crests.football-data.org/559.png",
+      "away_crest": "https://crests.football-data.org/558.png",
+      "p_home": 0.4799,
+      "p_draw": 0.2856,
+      "p_away": 0.2345,
+      "pick_1x2": "H",
+      "p_over25": 0.448,
+      "pred_home_goals": 1,
+      "pred_away_goals": 1
     }
   ],
   "recent": [
@@ -11501,8 +11531,8 @@
     }
   ],
   "counts": {
-    "predictions": 847,
+    "predictions": 849,
     "evaluated": 761,
-    "pending": 86
+    "pending": 88
   }
 }
