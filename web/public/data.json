@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:01:09.275025+00:00",
+  "generated_at": "2027-01-02T16:01:21.425876+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,21 +8,21 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 764,
-      "acc_1x2": 51.4398,
-      "acc_ou": 58.9005,
-      "acc_score": 9.9476,
-      "brier": 0.6004,
-      "logloss": 1.0142,
-      "rps": 0.2105
+      "n": 765,
+      "acc_1x2": 51.5033,
+      "acc_ou": 58.9542,
+      "acc_score": 9.9346,
+      "brier": 0.6,
+      "logloss": 1.0136,
+      "rps": 0.2104
     },
     "elo-v1": {
-      "n": 765,
-      "acc_1x2": 51.7647,
-      "acc_ou": 53.4641,
-      "acc_score": 9.6732,
-      "brier": 0.5958,
-      "logloss": 1.0021,
+      "n": 766,
+      "acc_1x2": 51.8277,
+      "acc_ou": 53.5248,
+      "acc_score": 9.6606,
+      "brier": 0.5956,
+      "logloss": 1.0018,
       "rps": 0.2087
     }
   },
@@ -46,11 +46,11 @@
       },
       {
         "competition": "PD",
-        "n": 169,
-        "acc_1x2": 53.8462,
-        "acc_ou": 64.497,
-        "acc_score": 10.0592,
-        "rps": 0.1919
+        "n": 170,
+        "acc_1x2": 54.1176,
+        "acc_ou": 64.7059,
+        "acc_score": 10.0,
+        "rps": 0.1914
       },
       {
         "competition": "PL",
@@ -88,10 +88,10 @@
       },
       {
         "competition": "PD",
-        "n": 170,
-        "acc_1x2": 52.3529,
-        "acc_ou": 55.2941,
-        "acc_score": 12.9412,
+        "n": 171,
+        "acc_1x2": 52.6316,
+        "acc_ou": 55.5556,
+        "acc_score": 12.8655,
         "rps": 0.2001
       },
       {
@@ -4697,6 +4697,12 @@
         "n": 764,
         "acc_1x2": 51.4398,
         "rps": 0.2105
+      },
+      {
+        "date": "2027-01-02",
+        "n": 765,
+        "acc_1x2": 51.5033,
+        "rps": 0.2104
       }
     ],
     "elo-v1": [
@@ -9289,24 +9295,30 @@
         "n": 765,
         "acc_1x2": 51.7647,
         "rps": 0.2087
+      },
+      {
+        "date": "2027-01-02",
+        "n": 766,
+        "acc_1x2": 51.8277,
+        "rps": 0.2087
       }
     ]
   },
   "upcoming": [
     {
-      "utc_date": "2027-01-02T13:00:00Z",
-      "competition": "PD",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/87.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.2019,
-      "p_draw": 0.2439,
-      "p_away": 0.5541,
-      "pick_1x2": "A",
-      "p_over25": 0.5689,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
+      "utc_date": "2027-01-02T12:30:00Z",
+      "competition": "PL",
+      "home_team": "Brighton Hove",
+      "away_team": "Man United",
+      "home_crest": "https://crests.football-data.org/397.png",
+      "away_crest": "https://crests.football-data.org/66.png",
+      "p_home": 0.6636,
+      "p_draw": 0.2096,
+      "p_away": 0.1268,
+      "pick_1x2": "H",
+      "p_over25": 0.6039,
+      "pred_home_goals": 2,
+      "pred_away_goals": 0
     },
     {
       "utc_date": "2027-01-02T15:00:00Z",
@@ -9380,21 +9392,6 @@
       "p_away": 0.2265,
       "pick_1x2": "H",
       "p_over25": 0.3693,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
-    {
-      "utc_date": "2027-01-02T15:15:00Z",
-      "competition": "PD",
-      "home_team": "Levante",
-      "away_team": "Valencia",
-      "home_crest": "https://crests.football-data.org/88.png",
-      "away_crest": "https://crests.football-data.org/95.png",
-      "p_home": 0.3864,
-      "p_draw": 0.2886,
-      "p_away": 0.325,
-      "pick_1x2": "H",
-      "p_over25": 0.48,
       "pred_home_goals": 1,
       "pred_away_goals": 1
     },
@@ -10541,6 +10538,25 @@
   ],
   "recent": [
     {
+      "utc_date": "2027-01-02T13:00:00Z",
+      "competition": "PD",
+      "home_team": "Rayo Vallecano",
+      "away_team": "Atleti",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/78.png",
+      "p_home": 0.2019,
+      "p_draw": 0.2439,
+      "p_away": 0.5541,
+      "pick_1x2": "A",
+      "actual_1x2": "A",
+      "correct_1x2": 1,
+      "correct_ou": 1,
+      "correct_score": 0,
+      "home_goals": 1,
+      "away_goals": 2,
+      "rps_1x2": 0.1198
+    },
+    {
       "utc_date": "2027-01-02T12:30:00Z",
       "competition": "PL",
       "home_team": "Brighton Hove",
@@ -10555,8 +10571,8 @@
       "correct_1x2": 1,
       "correct_ou": 1,
       "correct_score": 0,
-      "home_goals": 4,
-      "away_goals": 2,
+      "home_goals": null,
+      "away_goals": null,
       "rps_1x2": 0.0646
     },
     {
@@ -11470,30 +11486,11 @@
       "home_goals": 0,
       "away_goals": 2,
       "rps_1x2": 0.3406
-    },
-    {
-      "utc_date": "2026-12-19T15:00:00Z",
-      "competition": "PL",
-      "home_team": "Leeds United",
-      "away_team": "Fulham",
-      "home_crest": "https://crests.football-data.org/341.png",
-      "away_crest": "https://crests.football-data.org/63.png",
-      "p_home": 0.4822,
-      "p_draw": 0.3132,
-      "p_away": 0.2046,
-      "pick_1x2": "H",
-      "actual_1x2": "H",
-      "correct_1x2": 1,
-      "correct_ou": 0,
-      "correct_score": 0,
-      "home_goals": 3,
-      "away_goals": 0,
-      "rps_1x2": 0.155
     }
   ],
   "counts": {
     "predictions": 849,
-    "evaluated": 764,
-    "pending": 85
+    "evaluated": 765,
+    "pending": 84
   }
 }
