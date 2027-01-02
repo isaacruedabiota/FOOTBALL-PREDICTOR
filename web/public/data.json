@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:01:10.000925+00:00",
+  "generated_at": "2027-01-02T13:01:08.075288+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -9269,21 +9269,6 @@
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2027-01-02T12:30:00Z",
-      "competition": "PL",
-      "home_team": "Brighton Hove",
-      "away_team": "Man United",
-      "home_crest": "https://crests.football-data.org/397.png",
-      "away_crest": "https://crests.football-data.org/66.png",
-      "p_home": 0.6636,
-      "p_draw": 0.2096,
-      "p_away": 0.1268,
-      "pick_1x2": "H",
-      "p_over25": 0.6039,
-      "pred_home_goals": 2,
-      "pred_away_goals": 0
-    },
     {
       "utc_date": "2027-01-02T13:00:00Z",
       "competition": "PD",
