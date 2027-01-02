@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:01:08.075288+00:00",
+  "generated_at": "2027-01-02T14:01:11.316184+00:00",
   "main_model": "dc-v1",
   "baseline_model": "elo-v1",
   "labels": {
@@ -8,22 +8,22 @@
   },
   "summary": {
     "dc-v1": {
-      "n": 762,
-      "acc_1x2": 51.3123,
-      "acc_ou": 58.9239,
-      "acc_score": 9.9738,
+      "n": 763,
+      "acc_1x2": 51.3761,
+      "acc_ou": 58.8467,
+      "acc_score": 9.9607,
       "brier": 0.6009,
       "logloss": 1.0149,
-      "rps": 0.2106
+      "rps": 0.2107
     },
     "elo-v1": {
-      "n": 763,
-      "acc_1x2": 51.6383,
-      "acc_ou": 53.3421,
-      "acc_score": 9.6986,
-      "brier": 0.5965,
-      "logloss": 1.003,
-      "rps": 0.2089
+      "n": 764,
+      "acc_1x2": 51.7016,
+      "acc_ou": 53.4031,
+      "acc_score": 9.6859,
+      "brier": 0.5962,
+      "logloss": 1.0026,
+      "rps": 0.2088
     }
   },
   "by_competition": {
@@ -62,11 +62,11 @@
       },
       {
         "competition": "SA",
-        "n": 160,
-        "acc_1x2": 56.25,
-        "acc_ou": 53.75,
-        "acc_score": 11.25,
-        "rps": 0.2027
+        "n": 161,
+        "acc_1x2": 56.5217,
+        "acc_ou": 53.4161,
+        "acc_score": 11.1801,
+        "rps": 0.2031
       }
     ],
     "elo-v1": [
@@ -104,11 +104,11 @@
       },
       {
         "competition": "SA",
-        "n": 160,
-        "acc_1x2": 58.125,
-        "acc_ou": 39.375,
-        "acc_score": 8.75,
-        "rps": 0.2017
+        "n": 161,
+        "acc_1x2": 58.3851,
+        "acc_ou": 39.7516,
+        "acc_score": 8.6957,
+        "rps": 0.2015
       }
     ]
   },
@@ -4685,6 +4685,12 @@
         "n": 762,
         "acc_1x2": 51.3123,
         "rps": 0.2106
+      },
+      {
+        "date": "2027-01-02",
+        "n": 763,
+        "acc_1x2": 51.3761,
+        "rps": 0.2107
       }
     ],
     "elo-v1": [
@@ -9265,25 +9271,16 @@
         "n": 763,
         "acc_1x2": 51.6383,
         "rps": 0.2089
+      },
+      {
+        "date": "2027-01-02",
+        "n": 764,
+        "acc_1x2": 51.7016,
+        "rps": 0.2088
       }
     ]
   },
   "upcoming": [
-    {
-      "utc_date": "2027-01-02T13:00:00Z",
-      "competition": "PD",
-      "home_team": "Rayo Vallecano",
-      "away_team": "Atleti",
-      "home_crest": "https://crests.football-data.org/87.png",
-      "away_crest": "https://crests.football-data.org/78.png",
-      "p_home": 0.2019,
-      "p_draw": 0.2439,
-      "p_away": 0.5541,
-      "pick_1x2": "A",
-      "p_over25": 0.5689,
-      "pred_home_goals": 1,
-      "pred_away_goals": 1
-    },
     {
       "utc_date": "2027-01-02T14:00:00Z",
       "competition": "SA",
@@ -10547,6 +10544,25 @@
   ],
   "recent": [
     {
+      "utc_date": "2027-01-02T11:30:00Z",
+      "competition": "SA",
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/107.png",
+      "p_home": 0.3599,
+      "p_draw": 0.3037,
+      "p_away": 0.3364,
+      "pick_1x2": "H",
+      "actual_1x2": "H",
+      "correct_1x2": 1,
+      "correct_ou": 0,
+      "correct_score": 0,
+      "home_goals": 2,
+      "away_goals": 1,
+      "rps_1x2": 0.2614
+    },
+    {
       "utc_date": "2027-01-01T20:00:00Z",
       "competition": "PL",
       "home_team": "Leeds United",
@@ -11476,30 +11492,11 @@
       "home_goals": 2,
       "away_goals": 1,
       "rps_1x2": 0.1446
-    },
-    {
-      "utc_date": "2026-12-19T15:00:00Z",
-      "competition": "PL",
-      "home_team": "Bournemouth",
-      "away_team": "Coventry City",
-      "home_crest": "https://crests.football-data.org/bournemouth.png",
-      "away_crest": "https://crests.football-data.org/1076.png",
-      "p_home": 0.6848,
-      "p_draw": 0.1921,
-      "p_away": 0.123,
-      "pick_1x2": "H",
-      "actual_1x2": "D",
-      "correct_1x2": 0,
-      "correct_ou": 0,
-      "correct_score": 0,
-      "home_goals": 1,
-      "away_goals": 1,
-      "rps_1x2": 0.2421
     }
   ],
   "counts": {
     "predictions": 849,
-    "evaluated": 762,
-    "pending": 87
+    "evaluated": 763,
+    "pending": 86
   }
 }
